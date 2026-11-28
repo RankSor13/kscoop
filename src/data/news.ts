@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1795883678755-1",
+    "slug": "korean-actor-slammed-for-using-fan-letters-as-instagram-props-before-throwing-th",
+    "title": "Korean Actor Slammed For Using Fan Letters As Instagram Props Before Throwing Them Away—And Then Getting Caught",
+    "summary": "The controversy escalated on April 13th KST when actor Nam Yoon Soo reposted an inappropriate image of a balloon sculpture resembling female genitalia.",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/koreaboorewind/posts/korean-actor-slammed-for-using-fan-letters-as-instagram-props-before-throwing-th/1200954395925646/",
+    "date": "2026-11-28",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1795883679169-2",
+    "slug": "kim-so-hyuns-love-interest-uncovering-her-mystery-boyfriend",
+    "title": "Kim So Hyun's Love Interest: Uncovering Her Mystery Boyfriend",
+    "summary": "Kim So Hyun has been rumored to be in relationships with actors Yang Se Jong and Song Kang, her co-stars in the dramas \"Temperature of Love\" and \"Nevertheless,\"",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "gvng.org",
+    "sourceUrl": "https://www.gvng.org/kim-so-hyun-s-00337949/",
+    "date": "1 day ago",
+    "image": "https://www.gvng.org/uploads/kim-so-hyun-s-love-interest-uncovering_1200.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1795883680465-3",
+    "slug": "is-korean-actress-jung-ho-yeon-going-to-be-the-next-james-bond-girl",
+    "title": "Is Korean actress Jung Ho-yeon going to be the next James Bond girl?",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/shorts/au682D0z4OI",
+    "date": "2026-11-28",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1795883682703-4",
+    "slug": "any-k-drama-stars-you-stay-away-from-rkdramas",
+    "title": "Any k drama stars you stay away from? : r/kdramas",
+    "summary": "For me it’s Lee Hye-ri Ever since I watched my roomate is a gumiho I haven’t watched any of her projects. Which is too bad because I really ...",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "reddit.com",
+    "sourceUrl": "https://www.reddit.com/r/kdramas/comments/1y79e2v/any_k_drama_stars_you_stay_away_from/",
+    "date": "2026-11-28",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1795883682757-5",
+    "slug": "k-pops-biggest-dating-controversies-prove-that-love-can-come-at-a-serious-price-",
+    "title": "K-pop's biggest dating controversies prove that love can come at a serious price in the idol industry! From Taeyeon and Baekhyun to Jennie and V, these celebrity romances sparked fan",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/indigomusicdotcom/videos/k-pops-biggest-dating-controversies-prove-that-love-can-come-at-a-serious-price/4739024316383456/",
+    "date": "2026-11-28",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1795883684236-6",
+    "slug": "6-new-korean-dramas-you-dont-want-to-miss-december-2026-is",
+    "title": "6+ New Korean Dramas You Don't Want to Miss! 🔥🤯 December 2026 is ...",
+    "summary": "Some of the most anticipated releases include Gift starring Kim Woo-bin, The Sacred Jewel starring Ahn Bo-hyun, The Second Signal. Family Matters Season 2.",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/top2ten.asia/posts/december-2026-k-dramas-6-new-korean-dramas-you-dont-want-to-miss-december-2026-i/1705349594939902/",
+    "date": "2026-11-28",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1795801682815-1",
     "slug": "stay-strong-actor-go-kyung-pyo-apologises-for-the-recent-drunk-driving-accident-",
     "title": "Stay strong!! Actor Go Kyung Pyo apologises For the recent Drunk Driving Accident (DUI) ...",
@@ -18361,7 +18463,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-11-27T17:48:04.648Z";
+export const LAST_UPDATED = "2026-11-28T16:34:44.434Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
