@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1795970467553-1",
+    "slug": "s-old-instagram-post-resurfaces-after-breakup-with-limjiyeon",
+    "title": "s old instagram post resurfaces after breakup with - #LimJiYeon",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/ZAPZEEODK/videos/leedohyuns-old-instagram-post-resurfaces-after-breakup-with-limjiyeon/2867982900243128/",
+    "date": "2026-11-29",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1795970469176-2",
+    "slug": "toward-the-end-of-the-year-theres-usually-a-tradition-at-one-south",
+    "title": "Toward the end of the year, there's usually a tradition at one South ...",
+    "summary": "Toward the end of the year, there's usually a tradition at one South Korean media outlet, Dispatch, of revealing news about idols, actors, and actresses...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/61551933150668/posts/toward-the-end-of-the-year-theres-usually-a-tradition-at-one-south-korean-media-/122345515292064438/",
+    "date": "2026-11-29",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1795970469308-3",
+    "slug": "south-korean-stars-han-so-hee-at-lee-do-hyun-mainit-na-tinanggap-ng-fans",
+    "title": "South Korean stars han So-Hee at Lee Do-Hyun, mainit na tinanggap ng fans",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/gmanews/videos/south-korean-stars-han-so-hee-at-lee-do-hyun-mainit-na-tinanggap-ng-fans-saksi/1234107859556799/",
+    "date": "2026-11-29",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1795970475531-4",
+    "slug": "k-drama-update-november-2026-new-releases-on-netflix-disney-prime-video",
+    "title": "K-Drama Update November 2026: New Releases on Netflix, Disney+, Prime Video",
+    "summary": "No preview available.",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/DramaDrop320/videos/k-drama-update-november-2026-annyeong-chingus-heres-whats-happening-in-the-k-dra/4307137242755971/",
+    "date": "2026-11-29",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1795970476232-5",
+    "slug": "empress-remarriage-mdl-85-sajeeb-90-disney-2-francesca-next-door-2026",
+    "title": "empress remarriage MDL: 8.5 | Sajeeb: 9.0 | Disney+ 2) Francesca Next Door (2026)",
+    "summary": "12 K-Dramas Airing In November 2026 You Must Watch 1) The Remarried Empress (2026) Francesca Next Door (2026) One-of-a-Kind Romance (2026) Happy Anding (2026) ...",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/p/DgNFbAfza0G/",
+    "date": "2026-11-29",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1795970476417-6",
+    "slug": "upcoming-k-dramas-in-december-2026-december-5-gift-december-5-sacred-jewel-decem",
+    "title": "Upcoming K-Dramas in December 2026 December 5: Gift December 5: Sacred Jewel December 7: The Signal December 11: Tantara December 18",
+    "summary": "No preview available.",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/reel/DgJnGLmovdw/",
+    "date": "2026-11-29",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1795883678755-1",
     "slug": "korean-actor-slammed-for-using-fan-letters-as-instagram-props-before-throwing-th",
     "title": "Korean Actor Slammed For Using Fan Letters As Instagram Props Before Throwing Them Away—And Then Getting Caught",
@@ -18463,7 +18565,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-11-28T16:34:44.434Z";
+export const LAST_UPDATED = "2026-11-29T16:41:16.849Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
