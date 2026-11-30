@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1796071481277-1",
+    "slug": "han-ji-min-threatener-fined-in-first-trial-kpopmap",
+    "title": "Han Ji-min Threatener Fined In First Trial - Kpopmap",
+    "summary": "An online user was fined for threatening actor Han Ji- min. The perpetrator was fined 6 million won for online threats. The user posted 19 threatening messages ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/han-ji-min-threatener-fined-in-first-trial/1651339429181801/",
+    "date": "2026-11-30",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796071482378-2",
+    "slug": "lim-ji-yeon-and-lee-do-hyun-officially-break-up-after-the-glory",
+    "title": "Lim Ji Yeon and Lee Do Hyun Officially Break Up After The Glory",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/kdramachinguyaa/videos/lim-ji-yeon-and-lee-do-hyun-have-officially-broke-up-following-the-report-lee-do/2364154541097184/",
+    "date": "2026-11-30",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796071483133-3",
+    "slug": "go-kyung-pyo-finally-appears-after-dui",
+    "title": "Go Kyung-pyo Finally Appears After DUI",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/reel/DgM8xeMS_Le/",
+    "date": "2026-11-30",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796071483483-4",
+    "slug": "remember-this-controvery-the-former-girlfriend-of-actor-hong",
+    "title": "REMEMBER THIS CONTROVERY? 🤯 The former girlfriend of actor Hong ...",
+    "summary": "The former girlfriend of actor Hong Min Ki, 24, has reportedly been reported missing, prompting authorities to begin a search in Seoul.",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/koreanophiles/posts/remember-this-controvery-the-former-girlfriend-of-actor-hong-min-ki-24-has-repor/1607438101424116/",
+    "date": "2026-11-30",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796071483638-5",
+    "slug": "former-lover-of-hong-min-ki-missing-for-three-days-police-search-continues",
+    "title": "Former lover of Hong Min-ki missing for three days… Police search continues",
+    "summary": "A alleged that she had been subjected to assault and coerced into an abortion by Hong Min-ki. She claimed she was pressured to terminate the pregnancy",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "starnewskorea.com",
+    "sourceUrl": "https://www.starnewskorea.com/en/star/2026/11/29/2026112913050510754",
+    "date": "2 days ago",
+    "image": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high/21/2026/11/2026112913050510754_1.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796071484610-6",
+    "slug": "south-korean-actors-lee-do-hyun-and-lim-ji-yeon-have-reportedly-ended",
+    "title": "South Korean actors Lee Do Hyun and Lim Ji Yeon have reportedly ended ...",
+    "summary": "#South Korean actors Lee Do Hyun and Lim Ji Yeon have reportedly ended their romantic relationship after dating for approximately three years.",
+    "category": "gossip",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/armawathy.khyrana/videos/south-korean-actors-lee-do-hyun-and-lim-ji-yeon-have-reportedly-ended-their-roma/1422244133434294/",
+    "date": "2026-11-30",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1795970467553-1",
     "slug": "s-old-instagram-post-resurfaces-after-breakup-with-limjiyeon",
     "title": "s old instagram post resurfaces after breakup with - #LimJiYeon",
@@ -18565,7 +18667,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-11-29T16:41:16.849Z";
+export const LAST_UPDATED = "2026-11-30T20:44:46.206Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
