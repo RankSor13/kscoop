@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1796188781638-1",
+    "slug": "jung-ho-yeon-linked-to-james-bond-in-fan-editorial-wish-list",
+    "title": "Jung Ho-Yeon Linked to James Bond in Fan Editorial Wish List",
+    "summary": "Rumors are swirling online linking South Korean actress and model Jung Ho-yeon to the iconic James Bond franchise.",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/pennymor7/videos/rumors-are-swirling-online-linking-south-korean-actress-and-model-jung-ho-yeon-t/2717085342076995/",
+    "date": "2026-12-02",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796188783157-2",
+    "slug": "rkdramas-stay-updated-on-korean-tv-shows-and-films",
+    "title": "r/Kdramas - Stay Updated on Korean TV Shows & Films",
+    "summary": "r/kdramas: A welcoming place for fans of kdramas. We are your online destination for all things kdrama. Come on in, take your shoes off and let's…",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESYAHEIkXXgfT_NHKA33riczM_2cW2NltLsB--8ZY0V3WS51XE9LL8YLmVXzV-rraxqgMhMUgBv537m_BN9QUEA9a_PqZBXy89HECAmDGx6jJpM2swL9jt58w2WEHdJU8Yrg&gsessionid=nZ8favrDXZrjJ4JQPiUfmhmHfjPh1UiBwNMUqm7TnHsBW6r0FNtbow",
+    "date": "2 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796188783314-3",
+    "slug": "december-2026-k-dramas-sacred-jewel-tantara-family",
+    "title": "December 2026 K-Dramas: Sacred Jewel, Tantara, Family ...",
+    "summary": "Number 10 is 'Yumi's Cells Season 3' starring Kim Go-eun, returning April 2026. Number 9 is Netflix's 'Can This Love Be Translated' starring Kim Seon- ho and Go ...",
+    "category": "upcoming",
+    "author": "Dana Kim",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/dramagalaxyy/videos/dramas-airing-in-december-2026-tantara-sacredjewel-familymatters-ahnbohyun-kdram/2239601730302147/",
+    "date": "1 day ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796188783976-4",
+    "slug": "k-dramas-releasing-in-december-2026-on-netflix-and-other",
+    "title": "K-dramas releasing in December 2026 on Netflix and other ...",
+    "summary": "Upcoming K-dramas In December 2026! ❤✨ 05: #Gift 05: #SacredJewel 07: #Signal2 11: #Tantara 18: #FamilyMatters2 25: #OnYourGround #kdrama...",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/groups/505566004146406/posts/1636591341043861/",
+    "date": "2026-12-02",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796188784082-5",
+    "slug": "new-releases-on-disney-hulu-and-espn-in-december-2026",
+    "title": "New Releases On Disney+, Hulu & ESPN In December 2026",
+    "summary": "The Perfect Lie Season 1, Disney+ & Hulu. This scene is from the 2026 South Korean thriller series The Perfect Lie, featuring actors The Perfect Lie, Disney+ & ...",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESeQHEIkXXXb6RZFajDymLmXauVkUndrMw1fzuukrHJk6eFnxg5XChIUE8aQ4Ke9quTU6IvNm9u5RDncKH7AfnfcatFBUGouVKQ8daqVirTcwOGMWT6tye6nLT5Ijr8WQaQ_807HZ9OWg9vjdwzqtLbVEdkLLOcp65MHU&gsessionid=zPAyerZ1tEKrLyr-_lJz4_x5a9mM_bE1Goq3pAGBATUPLDPLCzhaaw",
+    "date": "5 days ago",
+    "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/81DA63E266DDA1D836A613AF9CAD1F4EFD282EFF693B30BFF359BF6FBBEA1984/scale?format=webp&amp;width=1200",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796188784537-6",
+    "slug": "portraits-of-delusion-genres-historical-mystery-horror",
+    "title": "Portraits of Delusion Genres: Historical, Mystery, Horror ...",
+    "summary": "Portraits of Delusion is an upcoming South Korean period mystery series set to premiere on Disney+ on January 6, 2027. ... new Korean drama coming to Disney+ on 6 ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESZgHEIkXXI2QURCSPq6H9BPMCZTG2bjMOI6t9rStTl2F2R1PDK3XCEOMUuE_RR_vS3bLii-sczfF-fj--8HFqrpe34U9-FsQkpIaTrcqf1nfbsO1OAuhfC75a3DEPzHMs6Np-NCpl3Q&gsessionid=zPAyerZ1tEKrLyr-_lJz4_x5a9mM_bE1Goq3pAGBATUPLDPLCzhaaw",
+    "date": "3 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1796071481277-1",
     "slug": "han-ji-min-threatener-fined-in-first-trial-kpopmap",
     "title": "Han Ji-min Threatener Fined In First Trial - Kpopmap",
@@ -18667,7 +18769,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-11-30T20:44:46.206Z";
+export const LAST_UPDATED = "2026-12-02T05:19:44.884Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
