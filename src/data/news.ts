@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1796291075009-1",
+    "slug": "ailees-k-drama-journey-from-fame-to-isolation",
+    "title": "Ailee's K-Drama Journey: From Fame to Isolation",
+    "summary": "Korean actress Choi Jin-sil, widely celebrated as \"The Nation's Actress,\" is regarded as one of the most tragic narratives in modern Korean entertainment ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/groups/1892495424525266/posts/2695424260899041/",
+    "date": "2026-12-03",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796291075427-2",
+    "slug": "police-search-for-hongmingis-missing-ex-girlfriend-zapzee",
+    "title": "Police search for #HongMinGi's missing ex-girlfriend | ZAPZEE",
+    "summary": "The video is a news-style report about South Korean actor Hong Min Gi and his missing ex-girlfriend. Opening with portraits of Hong Min Gi and on-screen...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESqQEBxCJF12HtMmTLTA8JfGAfbBVpDyQuHtW5TJ-d6ZFo_SVKmrleYHRxqrvFHEXLlI1cw7ATIKvXYpmCfXdk63YUXoi_JxrpBOzFLzP4nfYkZ-yWLVolaAkt1wGKBNK_Ui3QV50K2S57pNffhSurMbFmoY3aFh-jiVlEgZhdYB1tJNeiIbStJG3HF8vOwrDChC_7vqmTkqiGd7I3WwSVNwT29k_BaLXBrWH8&gsessionid=tDQHC-56v2oMoRpzAwnq526f1nOZCF9fTCbNwDgtJ5R08RYMlPKUvw",
+    "date": "3 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796291076879-3",
+    "slug": "mydramalist-news-latest-k-drama-news-and-asian",
+    "title": "MyDramaList News: Latest K-Drama News & Asian ...",
+    "summary": "Stay updated with the latest in Asian dramas. Explore news, trending shows, upcoming releases, and in-depth features on MyDramaList News.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "news.mydramalist.com",
+    "sourceUrl": "https://news.mydramalist.com/",
+    "date": "9 hours ago",
+    "image": "https://news.mydramalist.com/assets/mdlapp.png",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796291077384-4",
+    "slug": "k-popk-drama-news-comebacks-and-more",
+    "title": "K-Pop/K-drama News, Comebacks & More",
+    "summary": "Don't miss what's happening in K-pop! Get the latest news, comebacks, releases, idol updates, and fan-favorite moments—all the K-pop stories you'll want to ...",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESZQHEIkXX5mNXI-ERxQwnphsBlKcIY3ydOi78aXgwUu38xJPVdoiYpLJDN_QnAuEjABPqeKiXaidJ7K14pqZS4PkfbksEOTOtNIhb-NS5Gs1woKsLl-picbi0gGCoG1avGWGV0mlB&gsessionid=tDQHC-56v2oMoRpzAwnq526f1nOZCF9fTCbNwDgtJ5R08RYMlPKUvw",
+    "date": "5 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796291077655-5",
+    "slug": "yang-hong-won-leaves-comment-amid-divorce",
+    "title": "Yang Hong-won Leaves Comment Amid Divorce",
+    "summary": "Yang is divorcing model Won Hyun-joo over infidelity claims. This is a Korean news-style video … sensationalist gossip reporting on a celebrity breakup.",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESngEBxCJF16bM-Gl_M2AM99FXiiJoJdz-N7a7bCHsrH5RC-RUl8aBQTj9o2XcqLcELuZqvXFj9HCmTrf9ysjWy0tL0yjF-2sERCoXGEyBqjzGTuMUlPxFNTvmR5SfSKgGjCEpmsm5N0eRcMpGyjW514m3KH-NdJwBDsXSi5FU96xJbGtRhSC7NRqKRVNlaBF96Ng3DBp6RZBcT984B22oGg&gsessionid=tDQHC-56v2oMoRpzAwnq526f1nOZCF9fTCbNwDgtJ5R08RYMlPKUvw",
+    "date": "2026-12-03",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796291077761-6",
+    "slug": "palace-and-sunderland-eye-richarlison-tuesdays-gossip",
+    "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
+    "summary": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on ...",
+    "category": "gossip",
+    "author": "Rina Baek",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESjgEBxCJF11XlPCqFBe2B73btUgAZdghOIprjp2RSbEHY-tMimDBNKeBJDQzqBvtQrN2XC5Y1NrTfNBH3-8gy-F7lPdCuvgwuzYpJMrlVNi0ywbK6t9wyq35jUQX_9OmBXp-j1wwXBxSAMXij-4J-_VhL0l4bIiBKuzQAgfHnKZI8p9YAAhXik7dfz8DDI3FJ&gsessionid=tDQHC-56v2oMoRpzAwnq526f1nOZCF9fTCbNwDgtJ5R08RYMlPKUvw",
+    "date": "2 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1796188781638-1",
     "slug": "jung-ho-yeon-linked-to-james-bond-in-fan-editorial-wish-list",
     "title": "Jung Ho-Yeon Linked to James Bond in Fan Editorial Wish List",
@@ -18769,7 +18871,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-02T05:19:44.884Z";
+export const LAST_UPDATED = "2026-12-03T09:44:37.996Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
