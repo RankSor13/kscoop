@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1796402197494-1",
+    "slug": "k-pop-star-gina-choi-breaks-silence-on-2016-sex-work-scandal",
+    "title": "K-Pop Star Gina Choi Breaks Silence on 2016 Sex Work Scandal",
+    "summary": "K-Pop singer G.NA (real name Gina Choi) was fined $2 million won over prostitution charges, she emphasized her innocence",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "yahoo.com",
+    "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/articles/k-pop-star-gina-choi-195850543.html",
+    "date": "21 hours ago",
+    "image": "https://s.yimg.com/lo/mysterio/api/3b20db556fd89675f8bb377463eea798cc28cfd36e7f531c1a6def60e8c17a9c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fe__181%2F59ea2314f1f6d474828502f3c6b4dcb9.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796402197982-2",
+    "slug": "6-high-profile-korean-stars-who-were-rrested-over-the-years-kdrama",
+    "title": "6 HIGH PROFILE KOREAN STARS WHO WERE @RRESTED OVER THE YEARS | Kdrama",
+    "summary": "1) Park Yoochun (JYJ/TVXQ) for purchasing and 2) Seungri (BigBang) for the Burning Sun scandal including prostitution mediation, embezzlement, and illegal",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/allaboutkdrama2020/videos/6-high-profile-korean-stars-who-were-rrested-over-the-years-koreanstars-koreanac/4054512614857018/",
+    "date": "2026-12-04",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796402199132-3",
+    "slug": "top-male-idols-photo-accused-of-featuring-alleged-girlfriends-clothes-amid-datin",
+    "title": "Top Male Idol's Photo Accused Of Featuring Alleged Girlfriend's Clothes Amid Dating Accusations — Sparks Controversy",
+    "summary": "This post reports on a celebrity scandal involving a Korean actor. He is accused of having an affair, which allegedly caused his family to break up.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/koreaboorewind/posts/top-male-idols-photo-accused-of-featuring-alleged-girlfriends-clothes-amid-datin/1204765578877861/",
+    "date": "2026-12-04",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796402199314-4",
+    "slug": "hongmingis-ex-girlfriend-still-missing-she-has-reportedly-been-missing-for-four-",
+    "title": "HongMinGi's EX-GIRLFRIEND STILL MISSING! She has reportedly been missing for four days, with police continuing search operations near Mapo Bridge. The disappearance comes months",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/reel/DgcTsGuS-uU/",
+    "date": "2026-12-04",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796402199939-5",
+    "slug": "kim-min-recalls-wildfire-action-and-show-controversy-actor-kim-min-was-honored-f",
+    "title": "Kim Min Recalls Wildfire Action and Show Controversy. Actor Kim Min was honored for helping suppress a wildfire. He saw flames on his way home and helped put out the fire. Kim Min shared t",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/kim-min-recalls-wildfire-action-and-show-controversy/1674222827534111/",
+    "date": "2026-12-04",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796402201261-6",
+    "slug": "beloved-k-drama-actor-writes-petition-supporting-senior-actor-convicted-of-sexua",
+    "title": "Beloved K-Drama Actor Writes Petition Supporting Senior Actor Convicted Of Sexually Assaulting Student",
+    "summary": "South Korea's “Squid Game” actor O Yeong-su has been found guilty of sexual misconduct, a local court said Friday, after he was charged with assaulting a woman ...",
+    "category": "gossip",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/koreaboorewind/posts/beloved-k-drama-actor-writes-petition-supporting-senior-actor-convicted-of-sexua/1206689398685479/",
+    "date": "2026-12-04",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1796291075009-1",
     "slug": "ailees-k-drama-journey-from-fame-to-isolation",
     "title": "Ailee's K-Drama Journey: From Fame to Isolation",
@@ -18871,7 +18973,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-03T09:44:37.996Z";
+export const LAST_UPDATED = "2026-12-04T16:36:41.442Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
