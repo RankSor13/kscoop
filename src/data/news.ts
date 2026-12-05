@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1796489156338-1",
+    "slug": "kim-se-ui-detained-for-the-kim-soo-hyun-and-kim-sae-ron-case-speaks-immediately-",
+    "title": "Kim Se Ui, Detained For The Kim Soo Hyun And Kim Sae Ron Case, Speaks Immediately After Release",
+    "summary": "Kim Se Ui, head of the Garosero Research Institute, who was detained and indicted for defaming actor Kim Soo Hyun in relation to his scandal ... A Korean actor ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "koreaboo.com",
+    "sourceUrl": "https://www.koreaboo.com/news/kim-se-ui-detained-kim-soo-hyun-kim-sae-ron-case-speaks-immediately-after-release/",
+    "date": "12 hours ago",
+    "image": "https://image.koreaboo.com/2026/12/Kim-Se-Ui-FI-925x486-1.jpg?imop=Resize%2Cwidth%3D1200%3BConvert%2Cformat%3Djpeg&amp;Expires=1799161200&amp;KeyName=kb&amp;Signature=R4me0983PoIpAtSEPCg6p5Wu6UE=",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796489157524-2",
+    "slug": "kim-soo-hyun-returns-to-public-life-after-being-cleared-of-allegations",
+    "title": "Kim Soo-hyun returns to public life after being cleared of allegations",
+    "summary": "Actor Kim Soo-hyun, cleared of the allegations against him, smiled as he stood before reporters. Ahead of his official return to activities in South Korea ...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "biz.chosun.com",
+    "sourceUrl": "https://biz.chosun.com/en/en-entertainment/2026/12/04/4X6RBDA3DJHJJFAGVOVKACBDYI/",
+    "date": "2 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796489158810-3",
+    "slug": "youtuber-who-was-arrested-for-defaming-actor-kim-soo-hyun-granted-bail",
+    "title": "YouTuber who was arrested for defaming actor Kim Soo-hyun granted bail",
+    "summary": "Conservative YouTuber Kim Se-ui has been granted bail by a Seoul court after his arrest on charges of spreading false claims about actor Kim Soo-hyun.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "koreajoongangdaily.com",
+    "sourceUrl": "https://www.koreajoongangdaily.com/entertainment/youtuber-who-was-arrested-for-defaming-actor-kim-soohyun-granted-bail/13005226",
+    "date": "2 days ago",
+    "image": "https://image.koreajoongangdaily.com/12959759.jpg?imageId=12959759&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796489160011-4",
+    "slug": "kim-soo-hyun-returns-to-south-korean-press-after-20-months-as-police-find-no-sus",
+    "title": "Kim Soo-hyun Returns to South Korean Press After 20 Months as Police Find No Suspicion",
+    "summary": "Actor Kim Soo-hyun appeared before South Korean reporters for the first time in about 1 year and 8 months after police decided not to refer a case against ...",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "mk.co.kr",
+    "sourceUrl": "https://www.mk.co.kr/en/hot-issues/12226050",
+    "date": "2 days ago",
+    "image": "https://pimg.mk.co.kr/news/cms/202612/04/news-p.v1.20261204.2ea46396699142429790d12f268a5a87_R.png",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796489167142-5",
+    "slug": "kim-soo-hyun-cleared-of-false-rumors-and-returns-with-bright-smile-the-korea-dai",
+    "title": "Kim Soo-hyun — Cleared of False Rumors and Returns with Bright Smile - The Korea Daily",
+    "summary": "Actor Kim Soo-hyun makes a confident public return after being cleared of false minor dating rumors, heading to Taiwan for the AAA 2026.",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "en.koreadaily.com",
+    "sourceUrl": "https://en.koreadaily.com/kim-soo-hyun-return-cleared-false-rumors/",
+    "date": "2 days ago",
+    "image": "https://en.koreadaily.com/wp-content/uploads/2026/12/202612040803776586_6b11fad6aebde.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796489167642-6",
+    "slug": "actor-kim-soo-hyun-amid-legal-disputes-flashes-bright-smile-and-hand-heart-appea",
+    "title": "Actor Kim Soo-hyun, amid legal disputes, flashes bright smile and hand heart… appears before press for first time in 1 year and 8 months",
+    "summary": "Actor Kim Soo-hyun appeared before the press and fans after a long period following legal disputes. The photo shows actor Kim Soo-hyun departing for Taiwan ...",
+    "category": "gossip",
+    "author": "Rina Baek",
+    "source": "mt.co.kr",
+    "sourceUrl": "https://www.mt.co.kr/en/entertainment/2026/12/04/2026120411015442888",
+    "date": "2 days ago",
+    "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=870,fit=cover,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026120411015442888_1.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1796402197494-1",
     "slug": "k-pop-star-gina-choi-breaks-silence-on-2016-sex-work-scandal",
     "title": "K-Pop Star Gina Choi Breaks Silence on 2016 Sex Work Scandal",
@@ -18973,7 +19075,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-04T16:36:41.442Z";
+export const LAST_UPDATED = "2026-12-05T16:46:08.431Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
