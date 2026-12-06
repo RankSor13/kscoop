@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1796575567750-1",
+    "slug": "6-high-profile-korean-couples-whose-partner",
+    "title": "6 HIGH PROFILE KOREAN COUPLES WHOSE PARTNER ...",
+    "summary": "This post reports on a celebrity scandal involving a Korean actor. He is accused of having an affair, which allegedly caused his family to break up. The ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/allaboutkdrama2020/posts/6-high-profile-korean-couples-whose-partner-accused-of-cheating-koreanactor-kore/1671923848278934/",
+    "date": "2026-12-06",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796575568140-2",
+    "slug": "k-pop-star-gina-choi-breaks-silence-on-career-ending-prostitution-scandal",
+    "title": "K-pop star Gina Choi breaks silence on career-ending 'prostitution' scandal ...",
+    "summary": "K-pop star Gina Choi breaks silence on career-ending 'prostitution' scandal that left her suicidal after spending a decade living in 'fear'",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "dailymail.com",
+    "sourceUrl": "https://www.dailymail.com/tvshowbiz/article-16333533/Gina-Choi-gna-scandal-truth-kpop.html",
+    "date": "5 days ago",
+    "image": "https://i.dailymail.com/1s/2026/11/30/23/112818683-0-image-m-54_1796082306613.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796575569023-3",
+    "slug": "once-believed-to-be-dating-now-facing-a-strong-denial",
+    "title": "ONCE BELIEVED TO BE DATING, NOW FACING A STRONG DENIAL ...",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/groups/228426583063016/posts/1044185961487070/",
+    "date": "2026-12-06",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796575569186-4",
+    "slug": "yoo-joon-sang-and-song-seung-hwan-apologize-for-supporting-nam",
+    "title": "Yoo Joon-sang and Song Seung-hwan Apologize for Supporting Nam ...",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/actors-apologize-for-supporting-nam-kyung-joo/2205098763697825/",
+    "date": "2026-12-06",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796575570681-5",
+    "slug": "6-korean-couple-who-starred-together-in-one-drama-and-ended-in-real",
+    "title": "6 Korean Couple who starred together in one drama and ended in real ...",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/allaboutkdrama2020/videos/6-korean-couple-who-starred-together-in-one-drama-and-ended-in-real-and-some-got/1021106347063606/",
+    "date": "2026-12-06",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796575571775-6",
+    "slug": "top-5-popular-korean-couples-with-controversial-divorce",
+    "title": "Top 5 POPULAR KOREAN COUPLES WITH CONTROVERSIAL DIVORCE",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/allaboutkdrama2020/videos/top-5-popular-korean-couples-with-controversial-divorce-koreanstars-koreandrama/1212322654482158/",
+    "date": "2026-12-06",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1796489156338-1",
     "slug": "kim-se-ui-detained-for-the-kim-soo-hyun-and-kim-sae-ron-case-speaks-immediately-",
     "title": "Kim Se Ui, Detained For The Kim Soo Hyun And Kim Sae Ron Case, Speaks Immediately After Release",
@@ -19075,7 +19177,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-05T16:46:08.431Z";
+export const LAST_UPDATED = "2026-12-06T16:46:12.595Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
