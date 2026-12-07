@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1796678345257-1",
+    "slug": "individual-who-exposed-korean-stars-affair-gets-arrested",
+    "title": "Individual Who Exposed Korean Star's Affair Gets Arrested",
+    "summary": "A person identified as A, who exposed a Korean star's private life and raised suspicions of infidelity, has been arrested. According to a report by Sports ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "koreaboo.com",
+    "sourceUrl": "https://www.koreaboo.com/news/individual-exposed-korean-stars-affair-gets-arrested/",
+    "date": "5 days ago",
+    "image": "https://image.koreaboo.com/2026/02/Silhouette-FI-1.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796678346050-2",
+    "slug": "k-pop-star-gina-choi-breaks-silence-on-sex-work-scandal-teases-comeback-plan",
+    "title": "K-Pop Star Gina Choi Breaks Silence on Sex Work Scandal, Teases Comeback Plan",
+    "summary": "More than 10 years after K-Pop singer G.NA (real name Gina Choi) was fined $2 million won over prostitution charges, she emphasized her innocence while breaking ...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "eonline.com",
+    "sourceUrl": "https://www.eonline.com/news/1438588/k-pop-star-gina-choi-addresses-sex-work-scandal-teases-comeback",
+    "date": "4 days ago",
+    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261203/411d8e43-7279-4a13-863e-7d4f49990a79_1796326557.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796678346817-3",
+    "slug": "impersonating-that-actor-again-honey-send-me-money",
+    "title": "Impersonating 'That Actor' Again: \"Honey, Send Me Money\"",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "news.sbs.co.kr",
+    "sourceUrl": "https://news.sbs.co.kr/english/article.do?news_id=N1008881732",
+    "date": "2026-12-07",
+    "image": "https://img.sbs.co.kr/newimg/news/20261207/202247809_1280.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796678348701-4",
+    "slug": "k-pop-star-gina-choi-breaks-silence-on-sex-work-scandal-teases-comeback-plan",
+    "title": "K-Pop Star Gina Choi Breaks Silence on Sex Work Scandal, Teases Comeback Plan",
+    "summary": "K-pop star G.NA—real name Gina Choi—addressed the prostitution allegations that led to her 2016 fine: “I did not do the things people say I did.”",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "yahoo.com",
+    "sourceUrl": "https://www.yahoo.com/entertainment/videos/k-pop-star-gina-choi-212003938.html",
+    "date": "6 days ago",
+    "image": "https://s.yimg.com/lo/mysterio/api/dee4901e35575d290ba38bcec898a8c9f16198f76373833cfdeb2c7670404106/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fe_news_video_696%2F9f4bd3cc441295a981064ac7549fdc07.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796678349684-5",
+    "slug": "top-star-faces-massive-backlash-for-accusing-other-celebrities-of-wrongdoing",
+    "title": "Top Star Faces Massive Backlash For Accusing Other Celebrities Of Wrongdoing",
+    "summary": "A top Korean star is facing criticism for inappropriate remarks after casually mentioning baseless rumors about celebrities committing a crime.",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "koreaboo.com",
+    "sourceUrl": "https://www.koreaboo.com/news/top-star-faces-massive-backlash-accusing-celebrities-wrongdoing/",
+    "date": "1 day ago",
+    "image": "https://image.koreaboo.com/2026/12/Park-Myung-Soo-FI-2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796678350758-6",
+    "slug": "two-countries-celebrities-fell-in-love-but-broke-up-top-drama-world",
+    "title": "Two countries celebrities fell in love but broke up | TOP DRAMA WORLD",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/61586541503733/videos/two-countries-celebrities-fell-in-love-but-broke-up-shortdrama-shorts-songseungh/2242806806274255/",
+    "date": "2026-12-07",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1796575567750-1",
     "slug": "6-high-profile-korean-couples-whose-partner",
     "title": "6 HIGH PROFILE KOREAN COUPLES WHOSE PARTNER ...",
@@ -19177,7 +19279,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-06T16:46:12.595Z";
+export const LAST_UPDATED = "2026-12-07T21:19:11.744Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
