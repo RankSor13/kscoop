@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1796759912878-1",
+    "slug": "popular-actresss-recent-photos-spark-controversy-following-completion-of-k-drama",
+    "title": "Popular Actress's Recent Photos Spark Controversy Following Completion Of K-Drama",
+    "summary": "The recent controversy surrounding Kim Soo Hyun, involving his alleged relationship with the late Kim Sae Ron, highlights the precarious nature of fame in ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/koreaboorewind/posts/popular-actresss-recent-photos-spark-controversy-following-completion-of-k-drama/1212609374760148/",
+    "date": "2026-12-08",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796759913285-2",
+    "slug": "the-nations-adulterer-is-back-at-it-again-actor-ji-seung-hyun-has-reprised-his",
+    "title": "THE NATION'S ADULTERER IS BACK AT IT AGAIN 🤣 Actor Ji Seung Hyun has reprised his ...",
+    "summary": "'Good Partner' actor Ji Seung-Hyun apologized to viewers for the backlash of playing a cheating husband in the drama. Portraying the character of Kim Ji-Sang ...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/koreanophiles/posts/the-nations-adulterer-is-back-at-it-again-actor-ji-seung-hyun-has-reprised-his-v/1618426490325277/",
+    "date": "2026-12-08",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796759913491-3",
+    "slug": "popular-soloist-reveals-shes-suing-a-k-pop-label-sparking-major-speculations",
+    "title": "Popular Soloist Reveals She's Suing A K-Pop Label — Sparking Major Speculations",
+    "summary": "K-Pop soloist AleXa (also known as Kim Seri) has sparked major speculation after revealing that she is suing a major K-Pop label.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "koreaboo.com",
+    "sourceUrl": "https://www.koreaboo.com/news/popular-soloist-suing-major-kpop-label-sparking-major-speculations/",
+    "date": "1 day ago",
+    "image": "https://image.koreaboo.com/2026/12/FD2870-17.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796759913980-4",
+    "slug": "ahn-hyo-seop-loses-followers-after-kim-soo-hyun-interaction",
+    "title": "Ahn Hyo-seop loses followers after Kim Soo-hyun interaction",
+    "summary": "Several Korean celebrities, including Im Si-wan, Seol In- ah, Ahn Bo-hyun, and others, have reportedly unfollowed Kim Soo-hyun amid backlash from dating rumors ...",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/61551933150668/posts/looks-like-ahn-hyo-seop-is-loosing-followers-after-his-interaction-with-kim-soo-/122347526978064438/",
+    "date": "2026-12-08",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796759914184-5",
+    "slug": "when-does-entertainment-journalism-cross-the-line-into-targeted-harassment",
+    "title": "\"When does entertainment journalism cross the line into targeted harassment? ...",
+    "summary": "When does entertainment journalism cross the line into targeted harassment? For years, outlets like @koreaboo have relied on a toxic business model: taking ...",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/p/DgqGURkjV9z/",
+    "date": "2026-12-08",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796759914726-6",
+    "slug": "yoo-joon-sang-withdraws-petition-and-apologizes",
+    "title": "Yoo Joon-sang Withdraws Petition and Apologizes",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/yoo-joon-sang-withdraws-petition-and-apologizes/1451455257142280/",
+    "date": "2026-12-08",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1796678345257-1",
     "slug": "individual-who-exposed-korean-stars-affair-gets-arrested",
     "title": "Individual Who Exposed Korean Star's Affair Gets Arrested",
@@ -19279,7 +19381,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-07T21:19:11.744Z";
+export const LAST_UPDATED = "2026-12-08T19:58:36.269Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
