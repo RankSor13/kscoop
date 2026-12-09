@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1796857227874-1",
+    "slug": "where-do-you-stand-on-this-actors-ahn-hyo-seop-and-heo-nam-jun-are-facing",
+    "title": "WHERE DO YOU STAND ON THIS? 👀 Actors Ahn Hyo Seop and Heo Nam Jun are facing ...",
+    "summary": "Actors Ahn Hyo Seop and Heo Nam Jun are facing online backlash after viral clips from the December 6, 2026 Asia Artist Awards showed them interacting with Kim ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/p/DgppspRlsIs/",
+    "date": "2026-12-09",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796857228395-2",
+    "slug": "sm-entertainment-releases-statement-regarding-recent-viral-dating-allegations",
+    "title": "SM Entertainment Releases Statement Regarding Recent Viral Dating Allegations",
+    "summary": "The controversy began after unverified claims circulated online suggesting that Jungkook and Winter were in a romantic relationship.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/koreaboorewind/posts/sm-entertainment-releases-statement-regarding-recent-viral-dating-allegations/1211554928198926/",
+    "date": "2026-12-09",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796857228710-3",
+    "slug": "actors-withdraw-leniency-petition-for-nam-gyeong-ju-both-actors-withdrew-petitio",
+    "title": "Actors Withdraw Leniency Petition For Nam Gyeong-ju. Both actors withdrew petitions submitted for Nam Gyeong-ju. They apologized following public criticism over their petitions. Yu Jun-san",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/actors-withdraw-leniency-petition-for-nam-gyeong-ju/1697607058707685/",
+    "date": "2026-12-09",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1796857229844-4",
+    "slug": "december-2026-korean-drama-lineup-new-releases-and-premieres",
+    "title": "December 2026 Korean Drama Lineup: New Releases and Premieres",
+    "summary": "Tantara (Netflix) Starring: Song Hye Kyo, Gong Yoo, Lee Ha Nee, Cha Seung Won, Seolhyun and Na Moon Hee. Genre: Period, Music, Drama, Romance ...",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/groups/1892495424525266/posts/2698096817298452/",
+    "date": "⭐️ December 11",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796857230054-5",
+    "slug": "upcoming-k-dramas-2026-release-dates-and-premiere-schedule",
+    "title": "Upcoming K-dramas 2026 | Release Dates & Premiere Schedule",
+    "summary": "2026 K-Drama Premieres Love in Sync Premieres July 3, 2026 Streaming: Disney+ and Viu. The Husband Premieres July 4, KBS2 Streaming: Disney+. The Apartment Job ...",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "koreandramainsider.com",
+    "sourceUrl": "https://www.koreandramainsider.com/2026-upcoming-new-k-dramas",
+    "date": "5 days ago",
+    "image": "https://www.koreandramainsider.com/web/image/12273-a818fac5/premiers%20banner.webp",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1796857230586-6",
+    "slug": "7-2026-k-dramas-for-your-holiday-watch-lista-festive-screen-guide-to-staying-in",
+    "title": "7 2026 K-dramas for your holiday watch list—a festive screen guide to staying in",
+    "summary": "'The Remarried Empress' (November 2026) · 'Perfect Crown' (April 2026) · 'The Wonderfools' (May 2026) · 'The Legend of Kitchen Soldier' (May 2026) · 'Yumi's Cells 3 ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "tatlerasia.com",
+    "sourceUrl": "https://www.tatlerasia.com/lifestyle/entertainment/2026-k-dramas-for-your-holiday-watch-list",
+    "date": "3 days ago",
+    "image": "https://cdn.tatlerasia.com/tatlerasia/i/2026/12/04164518-the-remarried-empress-shin-min-a-0657bf26-c2a5-40f4-9c68-23cf2aade790_cover_1600x900.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1796759912878-1",
     "slug": "popular-actresss-recent-photos-spark-controversy-following-completion-of-k-drama",
     "title": "Popular Actress's Recent Photos Spark Controversy Following Completion Of K-Drama",
@@ -19381,7 +19483,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-08T19:58:36.269Z";
+export const LAST_UPDATED = "2026-12-09T23:00:32.030Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
