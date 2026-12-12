@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797118687873-1",
+    "slug": "how-k-netizens-expect-actresses-to-sit-at-award-shows-vs-reality",
+    "title": "How K-Netizens Expect Actresses to Sit at Award Shows vs Reality",
+    "summary": "Kim Sae Ron is shown speaking at a podium and is identified as having been fired from 'Trolley (2022)' due to drunk driving charges. Lee Na Eun (April) is said ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/followstephanieahn/videos/how-k-netizens-expect-actresses-to-sit-at-award-shows-leehyeri-korean-relatable/1794739951633564/",
+    "date": "2026-12-12",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797118689493-2",
+    "slug": "korea-hyeri0609",
+    "title": "#korea @hyeri_0609",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/reel/Dg0N1VkI532/",
+    "date": "2026-12-12",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797118689985-3",
+    "slug": "the-arctic-institute-center-for-circumpolar-security-studies",
+    "title": "The Arctic Institute – Center for Circumpolar Security Studies",
+    "summary": "The Arctic Institute is an interdisciplinary, independent think tank dedicated to research in the many dimensions of Arctic security.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "thearcticinstitute.org",
+    "sourceUrl": "https://www.thearcticinstitute.org/",
+    "date": "4 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797118690235-4",
+    "slug": "k-dramas-on-netflix-in-2026-there-are-still-more-series-to-come-but",
+    "title": "K-dramas on Netflix in 2026: there are still more series to come, but ...",
+    "summary": "No preview available.",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/doramasw/posts/k-dramas-on-netflix-in-2026-there-are-still-more-series-to-come-but-netflix-has-/1681112020123556/",
+    "date": "2026-12-12",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797118690389-5",
+    "slug": "what-k-dramas-are-coming-to-netflix-in-2026",
+    "title": "What K-dramas are coming to Netflix in 2026?",
+    "summary": "Public 2026 is officially the year of the K-drama! 7 must-watch series coming to Netflix, Disney+, and JTBC. including \"Bloodhounds 2\" on Netflix, \"Human X ...",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/groups/netflixrecommendationsmovielist2024/posts/2611203889392985/",
+    "date": "2026-12-12",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797118690566-6",
+    "slug": "ten-k-dramas-that-defined-2026-from-psychological-thrillers-to",
+    "title": "Ten K-dramas that defined 2026, from psychological thrillers to ...",
+    "summary": "Ten K-dramas that defined 2026, 01. Teach You a Lesson (2026) 02. Bloodhounds Season 2 (2026) — fight pure brotherhood … 03. Four Hands. Two Sonatas (2026) ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/p/DgxWg-ci8Hi/",
+    "date": "2026-12-12",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797037460406-1",
     "slug": "is-it-true-that-she-once-dated-a-korean-actor",
     "title": "Is it true that she once dated a Korean actor?",
@@ -19585,7 +19687,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-12T01:04:26.357Z";
+export const LAST_UPDATED = "2026-12-12T23:38:10.865Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
