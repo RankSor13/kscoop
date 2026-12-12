@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797037460406-1",
+    "slug": "is-it-true-that-she-once-dated-a-korean-actor",
+    "title": "Is it true that she once dated a Korean actor?",
+    "summary": "They broke up multiple times, notably after rumors that Hwang was dating co-star Daniel Choi during 'High Kick Through the Roof,' causing jealousy over kissing ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/groups/2205365657/posts/10163524100290658/",
+    "date": "2026-12-12",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797037460708-2",
+    "slug": "ok-ja-yeon-praises-yoo-yeon-seoks-courage-in-mbc-drama-liar",
+    "title": "Ok Ja-yeon Praises Yoo Yeon-seok's Courage in MBC Drama Liar",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/ok-ja-yeon-praises-yoo-yeon-seok-in-liar/1181996454208656/",
+    "date": "2026-12-12",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797037461777-3",
+    "slug": "park-bo-young",
+    "title": "Park Bo-young",
+    "summary": "Park Bo-young (Korean: 박보영 ; born February 12, 1990) is a South Korean actress. She is best known for her leading roles in the films Scandal Makers ...",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "en.wikipedia.org",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Park_Bo-young",
+    "date": "6 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797037461945-4",
+    "slug": "the-korea-herald",
+    "title": "The Korea Herald",
+    "summary": "The Korea Herald is South Korea's. Backlash over chief justice impeachment. Newsmaker Shin Hyun-joon saw Hallyu begin. the scandal that shook K-pop cover",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "koreaherald.com",
+    "sourceUrl": "https://www.koreaherald.com/",
+    "date": "3 days ago",
+    "image": "https://static.heraldcorp.com/wbazic/kh/www/image/sns.png",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797037464553-5",
+    "slug": "if-the-genders-were-reversed-how-would-people-react-its-ivan",
+    "title": "If the genders were reversed, how would people react? | It's IVAN",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/itsivanvideos/videos/rich-woman-funds-her-own-tv-series-just-to-kiss-a-young-actor-over-60-times/1872468470442326/",
+    "date": "2026-12-12",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797037465549-6",
+    "slug": "soompi-soompi-instagram-photos-and-videos",
+    "title": "Soompi (@soompi) • Instagram photos and videos",
+    "summary": "The original K-pop community and your No. 1 source for Korean entertainment. All your favorite romance fantasy stories come to life in the world of K-dramas",
+    "category": "gossip",
+    "author": "Rina Baek",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/soompi/?hl=en",
+    "date": "2026-12-12",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1796857227874-1",
     "slug": "where-do-you-stand-on-this-actors-ahn-hyo-seop-and-heo-nam-jun-are-facing",
     "title": "WHERE DO YOU STAND ON THIS? 👀 Actors Ahn Hyo Seop and Heo Nam Jun are facing ...",
@@ -19483,7 +19585,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-11T01:00:45.853Z";
+export const LAST_UPDATED = "2026-12-12T01:04:26.357Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
