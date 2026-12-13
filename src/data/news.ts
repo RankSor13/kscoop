@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797204381409-1",
+    "slug": "news-us-department-of-war",
+    "title": "News | U.S. Department of War",
+    "summary": "The Department of War provides the military forces needed to deter war and ensure our nation's security.",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "war.gov",
+    "sourceUrl": "https://www.war.gov/news/",
+    "date": "2 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797204381584-2",
+    "slug": "my-2026-kdrama-catalog-this-year-i-started-getting-more-into",
+    "title": "My 2026 Kdrama catalog🇰🇷🖤 This year I started getting more into ...",
+    "summary": "Upcoming Korean Dramas November 2026, Korean Dramas 2026, New K-Dramas ... Dramas, K-Drama Recommendations, November 2026 Releases, Korean Drama Watchlist .",
+    "category": "upcoming",
+    "author": "Soo Min Lee",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/p/Dg3yOXbGjnR/",
+    "date": "2026-12-13",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797204382321-3",
+    "slug": "cant-wait-for-portraits-of-delusion-already-excited-for-2027-want",
+    "title": "Can't wait for Portraits of Delusion Already excited for 2027 Want ...",
+    "summary": "No preview available.",
+    "category": "upcoming",
+    "author": "Dana Kim",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/reel/Dg3vFK4sWWF/",
+    "date": "2026-12-13",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797204382740-4",
+    "slug": "korean-entertainments",
+    "title": "Korean Entertainments",
+    "summary": "Suchana Bohara, now known as HARA, left her engineering studies in Nepal during her second year to pursue her dream of becoming a K‑pop idol.",
+    "category": "trending",
+    "author": "Hana Cho",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/popular/korean-entertainments/",
+    "date": "4 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "trending",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797204383238-5",
+    "slug": "congratulations-to-actor-ha-jung-woo-and-cha-jung-won-on-their-marriage",
+    "title": "Congratulations to actor Ha Jung woo and Cha Jung won on their marriage ...",
+    "summary": "No preview available.",
+    "category": "trending",
+    "author": "Mia Kwon",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/kdramachinguyaa/videos/congratulations-to-actor-ha-jung-woo-and-cha-jung-won-on-their-marriage-many-cel/2261017654476217/",
+    "date": "2026-12-13",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "trending",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797204384229-6",
+    "slug": "byeon-woo-seok-at-ji-ye-euns-wedding-fans-cant-stop",
+    "title": "BYEON WOO-SEOK AT JI YE-EUN'S WEDDING?! Fans Can't Stop ...",
+    "summary": "Ji Ye-eun and Vata's wedding has become a hot topic among Korean entertainment fans! ❤️ With familiar entertainment personalities connected to the ...",
+    "category": "trending",
+    "author": "Rina Baek",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=HSsUIEL6raI",
+    "date": "2026-12-13",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "trending",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797118687873-1",
     "slug": "how-k-netizens-expect-actresses-to-sit-at-award-shows-vs-reality",
     "title": "How K-Netizens Expect Actresses to Sit at Award Shows vs Reality",
@@ -19687,7 +19789,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-12T23:38:10.865Z";
+export const LAST_UPDATED = "2026-12-13T23:26:24.936Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
