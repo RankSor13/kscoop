@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797308572986-1",
+    "slug": "third-gen-idol-admits-to-dating-actress-after-relationship-was",
+    "title": "Third-Gen Idol Admits To Dating Actress After Relationship Was",
+    "summary": "Third-Gen Idol Admits To Dating Actress After Relationship Was \"Exposed\" By Fans.",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/koreaboorewind/posts/third-gen-idol-admits-to-dating-actress-after-relationship-was-exposed-by-fans/1219548870732865/",
+    "date": "2026-12-15",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797308573387-2",
+    "slug": "yeo-jin-goo-from-the-nations-little-brother-to-the-youngest-male",
+    "title": "\"Yeo Jin-goo 🌟🎬 From the \"Nation's Little Brother\" to the youngest male ...",
+    "summary": "On November 19, 2026, South Korean actor Byeon Woo-seok melted fans' hearts in newly released winter campaign visuals for the ADERERROR Holiday Project \"Merry ...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/p/Dg674SRlWGc/",
+    "date": "2026-12-15",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797308573779-3",
+    "slug": "relationship-between-song-hye-kyo-and-hyun-bin-shorts",
+    "title": "Relationship between SONG HYE KYO & HYUN BIN - #shorts",
+    "summary": "This video is a celebrity gossip compilation explaining why South Korean actor Hyun Bin married actress Son Ye-jin instead of former partner Song Hye-kyo.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/61586541503733/videos/relationship-between-song-hye-kyo-hyun-bin-shorts-shortdrama-shortsreels-songhye/2609307379568717/",
+    "date": "2026-12-15",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797308574691-4",
+    "slug": "the-christian-science-monitor-daily-for-december-14-2026",
+    "title": "The Christian Science Monitor Daily for December 14, 2026",
+    "summary": "Welcome to a new week. Leaders and delegates from the Group of 20 nations gather today at Doral, President Donald Trump's Miami-Dade resort.",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "csmonitor.com",
+    "sourceUrl": "https://www.csmonitor.com/Daily/2026/20261214",
+    "date": "8 hours ago",
+    "image": "https://www.csmonitor.com/extension/csm_daily/design/csm_design/images/csm_daily_logo_900x600.png",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797308574949-5",
+    "slug": "40-romance-korean-dramas-on-netflix-in-2026-full-list",
+    "title": "40+ Romance Korean Dramas on Netflix,... in 2026 || FULL LIST!",
+    "summary": "40+ Romance Korean dramas in 2026 || Featuring Stars #RomanceKdrama #ParkMinYoung #OurStickyLove #Jisoo. Hidden Gem K-Dramas on Disney+ | Underrated Korean ...",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=rz1gGaU-FSE",
+    "date": "2026-12-15",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797308575758-6",
+    "slug": "6-new-k-dramas-you-must-watch-in-november-2026",
+    "title": "6 NEW K-Dramas You MUST Watch in November 2026! ...",
+    "summary": "new releases on Netflix, Disney+ and more! NOVEMBER 2026 K-DRAMA LINEUP 📌 November 3 – The Remarried Empress. Platform: Disney+ 📌 November 9 – One-of-a-Kind ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/reel/Dg7PnAlN0od/",
+    "date": "2026-12-15",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797204381409-1",
     "slug": "news-us-department-of-war",
     "title": "News | U.S. Department of War",
@@ -19789,7 +19891,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-13T23:26:24.936Z";
+export const LAST_UPDATED = "2026-12-15T04:22:56.006Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
