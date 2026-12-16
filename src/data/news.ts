@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797446213022-1",
+    "slug": "jung-yoo-mi-sparks-marriage-rumors-with-kangta",
+    "title": "Jung Yoo Mi Sparks Marriage Rumors With Kangta",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/jung-yoo-mi-sparks-marriage-rumors-with-kangta/1743616573992998/",
+    "date": "2026-12-16",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797446214448-2",
+    "slug": "news-maxwell-air-force-base",
+    "title": "News - Maxwell Air Force Base",
+    "summary": "The official website of the Maxwell Air Force Base.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "maxwell.af.mil",
+    "sourceUrl": "https://www.maxwell.af.mil/News/",
+    "date": "6 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797446214662-3",
+    "slug": "10-k-dramas-that-broke-records-in-2026-ratings-netflix-and-disney",
+    "title": "10 K-Dramas That Broke Records in 2026 (Ratings, Netflix & Disney+)",
+    "summary": "Here are the 10 K-dramas that actually broke records in 2026, counted down from #10 to #1. Most Anticipated Netflix & Disney+ K-Dramas. K-Dramas on Disney+ | ...",
+    "category": "upcoming",
+    "author": "Dana Kim",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=M3ztJ00sbjw",
+    "date": "2026-12-16",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797446215397-4",
+    "slug": "6-new-k-dramas-you-must-watch-in-december-2026song-hye-kyo",
+    "title": "6 New K-Dramas You MUST WATCH in December 2026｜Song Hye Kyo ...",
+    "summary": "No preview available.",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/reel/DgxAel-tqPM/",
+    "date": "2026-12-16",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797446215741-5",
+    "slug": "what-a-show-to-release-at-the-end-of-2026-kdrama-koreandrama",
+    "title": "what a show to release at the end of 2026 #kdrama #koreandrama ...",
+    "summary": "No preview available.",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/awanderingsoulxo/posts/what-a-show-to-release-at-the-end-of-2026-kdrama-koreandrama-songhyekyo-gongyoo-/1830631625734110/",
+    "date": "2026-12-16",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797446215866-6",
+    "slug": "k-enter-shin-min-a-wins-hollywood-award-arirang-news",
+    "title": "[K-Enter] Shin Min-a wins Hollywood award | Arirang News",
+    "summary": "No preview available.",
+    "category": "trending",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/arirangtvnews/videos/k-enter-shin-min-a-wins-hollywood-award/1719678582854742/",
+    "date": "2026-12-16",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "trending",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797391474672-1",
     "slug": "lee-sang-min-disputes-ex-wifes-4b-won-debt-claim",
     "title": "Lee Sang-min Disputes Ex-Wife's 4B Won Debt Claim",
@@ -19993,7 +20095,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-16T03:24:44.799Z";
+export const LAST_UPDATED = "2026-12-16T18:36:57.382Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
