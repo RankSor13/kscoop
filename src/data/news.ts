@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797391474672-1",
+    "slug": "lee-sang-min-disputes-ex-wifes-4b-won-debt-claim",
+    "title": "Lee Sang-min Disputes Ex-Wife's 4B Won Debt Claim",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/lee-sang-min-disputes-ex-wifes-4b-won-debt-claim/4516038945206660/",
+    "date": "2026-12-16",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797391476706-2",
+    "slug": "lee-hye-youngs-debt-confession-sparks-backlash",
+    "title": "Lee Hye-young's Debt Confession Sparks Backlash",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/lee-hye-youngs-debt-confession-sparks-backlash/2432131370527805/",
+    "date": "2026-12-16",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797391477629-3",
+    "slug": "sung-hoon-and-oh-se-young-face-breakup-crisis",
+    "title": "Sung Hoon and Oh Se-young Face Breakup Crisis",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/sung-hoon-and-oh-se-young-face-breakup-crisis/1176224841575713/",
+    "date": "2026-12-16",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797391478437-4",
+    "slug": "her-family-went-broke-so-shes-selling-designer-bags-rumor-park",
+    "title": "'Her Family Went Broke, So She's Selling Designer Bags' Rumor: Park ...",
+    "summary": "Former weathercaster and broadcaster Park Eun-ji, 43, expressed anger over rumors that she was facing financial hardship and said she would pursue legal action.",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "mk.co.kr",
+    "sourceUrl": "https://www.mk.co.kr/en/society/12235332",
+    "date": "3 hours ago",
+    "image": "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.bbd1b1eb9e894b38b064fa7fc27d7ca3_R.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797391484218-5",
+    "slug": "ju-ji-hoon",
+    "title": "Ju Ji-hoon",
+    "summary": "Ju Ji-hoon (Korean: 주지훈 ; born May 16, 1982) is a South Korean actor and model. He first gained international recognition with his leading role in the ...",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "en.wikipedia.org",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ju_Ji-hoon",
+    "date": "7 days ago",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ju_Ji-hoon_in_February_2025.png/960px-Ju_Ji-hoon_in_February_2025.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797391484540-6",
+    "slug": "10-upcoming-k-dramas-in-2027",
+    "title": "10 upcoming k-dramas in 2027",
+    "summary": "1. Portraits of Delusion — Kim Seon-ho + Bae Suzy reunite, Jan 6 on Disney+ 2. All of Us Are Dead Season 2 — the zombies are back, February on Netflix 3. Kin ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/kdrama.girlie.x/posts/2027-is-about-to-be-stacked-10-k-dramas-coming-next-year1-portraits-of-delusion-/122119935993538390/",
+    "date": "2026-12-16",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797308572986-1",
     "slug": "third-gen-idol-admits-to-dating-actress-after-relationship-was",
     "title": "Third-Gen Idol Admits To Dating Actress After Relationship Was",
@@ -19891,7 +19993,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-15T04:22:56.006Z";
+export const LAST_UPDATED = "2026-12-16T03:24:44.799Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
