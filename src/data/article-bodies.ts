@@ -1,7 +1,7 @@
 /**
  * Structured article bodies for K-Scoop news items.
  * Managed by: .github/workflows/refresh-news.mjs
- * Last updated: 2026-12-16T18:36:57.385Z
+ * Last updated: 2026-12-17T14:49:47.329Z
  *
  * Each value is { body: BodyBlock[], takeaways: string[] }.
  */

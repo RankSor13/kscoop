@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797518983994-1",
+    "slug": "korean-actress-agency-addresses-marriage-rumors-with-k-pop-star",
+    "title": "Korean Actress' Agency Addresses Marriage Rumors With K-Pop Star",
+    "summary": "The recent buzz stems from an old online post that resurfaced, featuring alleged text exchanges that some fans connected to Byeon Yo-han and Kim Go- eun — ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/koreaboorewind/posts/korean-actress-agency-addresses-marriage-rumors-with-k-pop-star/1221941007160318/",
+    "date": "2026-12-17",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797518984431-2",
+    "slug": "lee-sang-min-demands-truth-over-debt-claims",
+    "title": "Lee Sang-min Demands Truth Over Debt Claims",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/lee-sang-min-demands-truth-over-debt-claims/2147651706117429/",
+    "date": "2026-12-17",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797518985925-3",
+    "slug": "karina-and-lee-jae-wooks-dating-car-surprised-everyone-a-recent-post-is",
+    "title": "Karina and Lee Jae-wook's Dating Car Surprised Everyone A recent post is ...",
+    "summary": "No preview available.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/reel/Dg-pxTzNEpu/",
+    "date": "2026-12-17",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797518986449-4",
+    "slug": "i-think-were-handling-the-andteam-situation-very-poorly",
+    "title": "i think we're handling the &team situation very poorly",
+    "summary": "I think blaming HYBE is honestly lazy and insane because idols still have access to their phones and this was one of the biggest scandals in Korea. He likely ...",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "reddit.com",
+    "sourceUrl": "https://www.reddit.com/r/kpoptrulyuncensored/comments/1ymtr6n/i_think_were_handling_the_team_situation_very/",
+    "date": "2026-12-17",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797518986529-5",
+    "slug": "kimseonho-is-set-to-have-a-busy-start-to-2027-with-two-upcoming-dramas",
+    "title": "KimSeonHo is set to have a busy start to 2027, with two upcoming dramas ...",
+    "summary": "The series is scheduled to premiere on Disney+ on January 6, 2027. The series premiered on Netflix on January 16, 2026. 2026 is THE year to get into the K- ...",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/groups/love.kdrama/posts/1799833671706641/",
+    "date": "2026-12-17",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797518986647-6",
+    "slug": "most-anticipated-k-dramas-coming-in-2027-confirmed",
+    "title": "Most ANTICIPATED K-Dramas Coming in 2027! (CONFIRMED!)",
+    "summary": "Away (2020-2026) Bubble Cinema 28 Netflix Korean Drama in 2027!",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=f7OBNYON8Oc",
+    "date": "2026-12-17",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797446213022-1",
     "slug": "jung-yoo-mi-sparks-marriage-rumors-with-kangta",
     "title": "Jung Yoo Mi Sparks Marriage Rumors With Kangta",
@@ -20095,7 +20197,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-16T18:36:57.382Z";
+export const LAST_UPDATED = "2026-12-17T14:49:47.326Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
