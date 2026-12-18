@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797604712541-1",
+    "slug": "httpslbmirrordailynewsstory94846",
+    "title": "https://lb.mirrordaily.news/story/94846",
+    "summary": "2 days ago",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "lb.mirrordaily.news",
+    "sourceUrl": "https://lb.mirrordaily.news/story/94846",
+    "date": "2026-12-18",
+    "image": "https://statics-prod.mirrordaily.news/images/4a1cbf12-3a54-46cd-8c1c-2e9e58a39899.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797604714266-2",
+    "slug": "13-best-k-dramas-of-2026-ranked-and-where-to-watch",
+    "title": "13 Best K-Dramas of 2026, Ranked (and Where to Watch)",
+    "summary": "Discover the 13 best K-dramas of 2026, from 'Perfect Crown' to '100 Days of Deception,' including cast details and where to stream each series.",
+    "category": "upcoming",
+    "author": "Soo Min Lee",
+    "source": "parade.com",
+    "sourceUrl": "https://parade.com/tv/best-korean-dramas-2026",
+    "date": "15 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797604714409-3",
+    "slug": "kdrama-netflix-2026-release-date",
+    "title": "Kdrama Netflix 2026 Release Date",
+    "summary": "Get a look at the most anticipated K-dramas set to premiere on Netflix in 2026. See what's coming, including the thriller 'The Blue Road' starring Son Suk-ku ...",
+    "category": "upcoming",
+    "author": "Dana Kim",
+    "source": "tiktok.com",
+    "sourceUrl": "https://www.tiktok.com/discover/kdrama-netflix-2026-release-date",
+    "date": "4 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797604715241-4",
+    "slug": "they-thought-it-was-just-a-simple-card-game-oh-how-wrong",
+    "title": "They thought it was just a simple card game... Oh, how wrong ...",
+    "summary": "The post announces the series is set to premiere on December 18th on Disney+. Korean drama '파이널 피스' (The Final Piece), set for release August 26, 2026.",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESrQEBxCJF15-EhdqAoaA4l9TZIvqqlcKMKcAdDAq0wdaiE45If3mmJZWmW8Z50C6-b-3IKwNrdqAufO3Za4sGNx4OOf5bm1XD-zw3bKNoFokWohGLeOiked8gqrXdIHjrRbpFrQvnRSWyeQBpAfehjogs7TAgoIg38R06XE74W5Vr0GsakzaY24nZsmTgTu3MVE9w2ilvmEh7tgjF6OoslHnJUNSqdU-_vqr03fkGvw&gsessionid=TpcPbIuZ3yogXZcpvDAl8ZI2ZwERpwYu0IvK9ulzKoPpnYvwdIjeiA",
+    "date": "11 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797604717016-5",
+    "slug": "8-new-k-dramas-in-november-2026-to-add-to-your",
+    "title": "8 New K-Dramas In November 2026 To Add To Your ...",
+    "summary": "The Remarried Empress. Premiere Date: November 4, 2026 Network: Disney+ Schedule: TBA Genre: Fantasy, Romance Cast: Shin Min-Ah, Ju Ji-Hoon, Lee Jong-Suk, Lee",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESdAHEIkXX2fGZKAb6uGnQWeiwRtSMXAsBQUn2e4npYa9awOR8-idrxQmliO6xHi5bN0eqUySs5261bTxKsK-vxUqsNdlvNwVgkUWlBs3u9sNlyb6cVQGbx8nkM8c9mQma-DQQgNdjijk8QHPgh0x8vj-Ek0xR&gsessionid=TpcPbIuZ3yogXZcpvDAl8ZI2ZwERpwYu0IvK9ulzKoPpnYvwdIjeiA",
+    "date": "4 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797604717238-6",
+    "slug": "top-10-on-disney-in-south-korea-on-december-18-2026",
+    "title": "TOP 10 on Disney+ in South Korea on December 18, 2026",
+    "summary": "The most popular movies and TV shows on Disney+ in South Korea. 1. – Avengers: Endgame 34 d 2. – The Fantastic 4: First Steps 23 d 3. – Thunderbolts* 33 d 4. + ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESeQHEIkXX1IT4Yf-f7W2wDxpQqDXWQF2HP6BHrpzMeDProjWA5t7dq3-MmID92Goh7tD_4HzS-vgfWAYn-wrOewneznWcwd1aoOfEyuLuNYum48ntuLErws4uo6--SyBVT3MSSz30-ibJXhCCeoMRgv9Atu73FdxHzw8&gsessionid=TpcPbIuZ3yogXZcpvDAl8ZI2ZwERpwYu0IvK9ulzKoPpnYvwdIjeiA",
+    "date": "2 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797518983994-1",
     "slug": "korean-actress-agency-addresses-marriage-rumors-with-k-pop-star",
     "title": "Korean Actress' Agency Addresses Marriage Rumors With K-Pop Star",
@@ -20197,7 +20299,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-17T14:49:47.326Z";
+export const LAST_UPDATED = "2026-12-18T14:38:37.461Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
