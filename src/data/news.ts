@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797688042341-1",
+    "slug": "kim-u-seok-and-kang-na-eon-break-up",
+    "title": "Kim U-seok and Kang Na-eon Break Up",
+    "summary": "Kim U-seok and Kang Na-eon Break Up. The stars ended their public relationship after two years. Both agencies stated they decided to remain good colleagues.",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/kim-u-seok-and-kang-na-eon-break-up/1208493645460663/",
+    "date": "2026-12-19",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797688044110-2",
+    "slug": "korean-actor-tried-to-set-up-two-fellow-stars-on-a-blind",
+    "title": "Korean Actor Tried To Set Up Two Fellow Stars On A Blind ...",
+    "summary": "Reports claimed he refused physical contact scenes due to pressure from then-girlfriend actress Seo Ye-ji, evidenced by leaked text messages where she ...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESuwEBxCJF10i_HfzrbafkR_CrIPtB2q_R5rzxm8z7P3l6dJ9eprb6AofrQ4OOMAdvuFeVcwRWYjPpNZM5ZchuWnTnaxQLTnZK75JtjPMOwzmAioKnXRz4j1wP2j1U_AQJskS-JU8vbii1nHlfK_99MEAmly95vYy9KnysC1CLYn0jNQavnIwFOsaZhLKzBtbPSBSjp7n5oOnNMv1PiQIZv0mJLRjoY3UTJd-ZFFF1shI92hVVVj2neq6urz7s&gsessionid=qAwZolH6ceRJHi6ZpTRkaIYApYQfbqowmiKLJFdQaKzfERP420rSNA",
+    "date": "2026-12-19",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797688044370-3",
+    "slug": "sunwoo-yong-yeo-confesses-she-has-never-kissed-anyone",
+    "title": "Sunwoo Yong-yeo Confesses She Has Never Kissed Anyone",
+    "summary": "The 82-year-old actor confessed she has never kissed anyone. When staff doubted her, she declared herself a lip virgin. premarital pregnancy.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESrQEBxCJF1zdfXIj4fDP3DUPAWlr503g5TM8ozb1yViV7uirIVuffX-MtsoF-sEQ54f30IYXaXqSUkSKprJ2TULlon3mPKHT5-QmStgc424iuhBMW5E7ccrhq6Ml64dPviG-OII1ox4o4S1EkheaOqjy_fK5XyhIi-dWVfx3jWaOQ5AHnbQ1fBdwUNy-nJWsbTiS_aQn0A0jHZfgJn63iopL03HNZ_jFYQfM9TaV7-w&gsessionid=qAwZolH6ceRJHi6ZpTRkaIYApYQfbqowmiKLJFdQaKzfERP420rSNA",
+    "date": "2026-12-19",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797688045455-4",
+    "slug": "karina-and-lee-jae-wooks-dating-car-surprised-everyone",
+    "title": "Karina and Lee Jae-wook's Dating Car Surprised Everyone ...",
+    "summary": "Karina and Lee Jae-wook's Dating Car Surprised Everyone A recent post is bringing back the 2024 dating news of aespa's Karina and actor Lee Jae-wook.",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESaQHEIkXXwh2PaZrf7fWIcv7BZxoOUsm8qN0GKyg8dpILAgC9l1QgJsWUjKEzvfuKY4CSZnALZBF_cYwSVKN0TI3_MwfyNCfGHzq4LMNgKX-3H3_jqOW-uMTmEwSQG6Jv28xxhw-nMuIwCw&gsessionid=qAwZolH6ceRJHi6ZpTRkaIYApYQfbqowmiKLJFdQaKzfERP420rSNA",
+    "date": "2026-12-19",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797688045799-5",
+    "slug": "17-years-apart-kim-go-eun-and-shin-hakyuns-love",
+    "title": "17 years apart —KIM GO EUN & SHIN HAKYUN's LOVE ...",
+    "summary": "The video is a short informational clip about the former relationship between South Korean actress Kim Go Eun and actor Shin Ha Kyun.",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESzwEBxCJF19EwTY7z5HrDR5yCb4tpdwQc6fumwbGmCvMhfu-mHVd2SSpBQxtZQcsZNRQImZiAGS0aZQAl3lWPaTbbK3QQQrxnwnYn3i4Q7O5VqkHukPU4Y0Ky11RYopEZvIL_k58FP6HutDn0_0KsqBUbHalVYiMcuXgh5BVS749b0ehmvqdYTtXy-7xY1GVwtFOGTtTF2JIKpgB8UleOrE-ss9eCBGDqQTM57OaXV7ICiNJTQy_saVABI4dRxCa3QpeoPUVnVn0la0UUnIMGc3k&gsessionid=qAwZolH6ceRJHi6ZpTRkaIYApYQfbqowmiKLJFdQaKzfERP420rSNA",
+    "date": "2026-12-19",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797688045898-6",
+    "slug": "what-was-your-favorite-disney-k-drama-of-2026",
+    "title": "What was your favorite Disney+ K-drama of 2026?",
+    "summary": "The new Korean dramas on Disney+ in 2026 include \"The Husband\" starring Namkoong Min, which premiered on July 4, 2026, and \"The Remarried Empress\" starring Shin ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/groups/netflixkdrama/posts/1670173201520427/",
+    "date": "2026-12-19",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797604712541-1",
     "slug": "httpslbmirrordailynewsstory94846",
     "title": "https://lb.mirrordaily.news/story/94846",
@@ -20299,7 +20401,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-18T14:38:37.461Z";
+export const LAST_UPDATED = "2026-12-19T13:47:26.032Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
