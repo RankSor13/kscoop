@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797775262312-1",
+    "slug": "cha-eun-woo-and-kim-soo-hyun-two-controversies-that",
+    "title": "Cha Eun-woo & Kim Soo-hyun: Two Controversies That ...",
+    "summary": "Cha Eun-woo & Kim Soo-hyun: Two Controversies That Shook Korean Entertainment Cha Eun-woo faced scrutiny over a reported 20 billion won tax issue and later ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/mikesungkr/videos/cha-eun-woo-kim-soo-hyun-two-controversies-that-shook-korean-entertainment-cha-e/2060503075306637/",
+    "date": "2026-12-20",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797775263715-2",
+    "slug": "cha-eun-woo-and-kim-soo-hyun-two-controversies-that",
+    "title": "Cha Eun-woo & Kim Soo-hyun: Two Controversies That ...",
+    "summary": "Cha Eun-woo & Kim Soo-hyun: Two Controversies That Shook Korean Entertainment Cha Eun-woo faced scrutiny over a reported 20 billion won tax issue and later ...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/mikesungkr/videos/cha-eun-woo-kim-soo-hyun-two-controversies-that-shook-korean-entertainment-cha-e/1007677462168993/",
+    "date": "2026-12-20",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797775264680-3",
+    "slug": "korean-actress-agency-addresses-marriage-rumors-with",
+    "title": "Korean Actress' Agency Addresses Marriage Rumors With ...",
+    "summary": "This is a fast-paced social media compilation titled 'Korean Celebrities And Their Rumoured Girlfriends,' set to an upbeat instrumental hip-hop track.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESvQEBxCJF13FRcPS8qS48SWXyuR8dIG990GwJarwi9fZzIm9Awr-4tReL7EBMcivG17jVl7ScTYIcGQ8Q16tWzXBlXK2TrkUwJHjAMcQP4IUtmy480JXxQM32PStxqzjYuaajXfOcQV563sqlJgWiBv75bL9cnCTm_T2o8qOE5fOFubBpbRaFU-juctSxI7TagkdqzXW_955pWin7o5hSg_Axy5NIHQp02nbQjkTomlTalbQfhcqtPO_KOKspCFM&gsessionid=A52wZgs9VtOeoUA9aXzI3_9uR5eHc2kflKNIFRz4m8aaRjIjmHj0OQ",
+    "date": "2026-12-20",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797775265069-4",
+    "slug": "lee-chang-dongs-korean-film-possible-love-made",
+    "title": "lee chang-dong's korean film \"possible love\" made ...",
+    "summary": "\"possible love,\" the netflix film by director lee chang-dong, won 2 of them: best actress for jeon do-yeon, and best screenplay, shared by lee and writer oh ...",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESZgHEIkXXxRAloiwLpKeBxY-ppBxIU81WWhDbTZ0bE6QpA6vkS4pxcrs-RowmHnovhYyVajFctxFhAAhjBXwkW7j602w2JO-FcCx1TDW8KMAr6DdUWOBAzZks7u4bUYnMV2FwGyC-oQ&gsessionid=A52wZgs9VtOeoUA9aXzI3_9uR5eHc2kflKNIFRz4m8aaRjIjmHj0OQ",
+    "date": "2026-12-20",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797775265558-5",
+    "slug": "sung-joon",
+    "title": "Sung Joon",
+    "summary": "Bang Sung-joon (born July 10, 1990), credited mononymously as Sung Joon, is a South Korean actor and model. He became best known for his leading roles in ...",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESZQHEIkXXXkj6KUZ96Etc99mi5DmL2gKS3bYSNzTPP5kgBI68nCqbeBxZd12lJwU55ZZKYgT1GTVXLGV9KOWIkZwfWvuhVGLALvREW5NWuIXkJSZ5Pk7mtdoJNycfTV6TgU6PBieH&gsessionid=A52wZgs9VtOeoUA9aXzI3_9uR5eHc2kflKNIFRz4m8aaRjIjmHj0OQ",
+    "date": "5 days ago",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sung_Joon_%28%EC%84%B1%EC%A4%80%29_at_the_SBS%E2%80%99s_series_%22The_Fiery_Priest_season_2%22_Production_Presentation_on_8_November_2024.png/1280px-Sung_Joon_%28%EC%84%B1%EC%A4%80%29_at_the_SBS%E2%80%99s_series_%22The_Fiery_Priest_season_2%22_Production_Presentation_on_8_November_2024.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797775265909-6",
+    "slug": "the-best-10-netflix-kdrama-and-cdrama-of-2026",
+    "title": "The best 10 Netflix kdrama and cdrama of 2026??",
+    "summary": "It then cycles through ten title cards with poster art: 'Undercover Miss Hong (2026)', 'The Art of Sarah (2026)', 'Notes From the Last Show (2026)', 'If Wishes ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/groups/love.kdrama/posts/1804073704615971/",
+    "date": "2026-12-20",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797688042341-1",
     "slug": "kim-u-seok-and-kang-na-eon-break-up",
     "title": "Kim U-seok and Kang Na-eon Break Up",
@@ -20401,7 +20503,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-19T13:47:26.032Z";
+export const LAST_UPDATED = "2026-12-20T14:01:06.011Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
