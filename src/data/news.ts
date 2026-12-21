@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797874198429-1",
+    "slug": "2027-is-going-to-be-another-exciting-year-for-k-drama",
+    "title": "\"2027 is going to be another exciting year for K-drama ...",
+    "summary": "This is a fast-paced promotional video announcing '12 NEW K- DRAMAS TO WATCH THIS OCTOBER 2026!' The narrator lists upcoming series while visuals cycle through ...",
+    "category": "upcoming",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/100069035994897/videos/2027-is-going-to-be-another-exciting-year-for-k-drama-lovers-upcoming-spoiler-kd/1695924618783428/",
+    "date": "2026-12-21",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797874200542-2",
+    "slug": "best-korean-dramas-to-watch-on-netflix-disney",
+    "title": "Best Korean Dramas To Watch on Netflix, Disney+",
+    "summary": "Top 10 Most Trending Korean Dramas December 2026 | Best Korean Dramas To Watch on Netflix, Disney+",
+    "category": "upcoming",
+    "author": "Soo Min Lee",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=a12Ci5J20a8",
+    "date": "2026-12-21",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797874200979-3",
+    "slug": "2027-lineup-kdrama-list-gagan-explain",
+    "title": "2027 lineup Kdrama list. | Gagan Explain",
+    "summary": "Titles shown include 'Between Steps' (5 October, Hulu/Disney+), 'Kidnap Game' (6 October, Viu/Disney+), 'Merry Berry Love' (7 October, Disney+), 'Take Charge ...",
+    "category": "upcoming",
+    "author": "Dana Kim",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESlgEBxCJF1_kSBsVgVqkDP4V3QWxEGLMCLXtAUMpHfgU5RCaMvyFnYEAA4yTdX3r6JkBst5zPrjdwAVJrycfhZN0q66ZzHzfy4NmYo6qsXblMt6O5XZbUykvYns6_ng60qGqbZXUAw_6JS5WyaD3_QGvJsR1Xdis9GtorI72zIA-iQBDq7pBFHfF5mcHSWdvBUFXP4mPlTpg&gsessionid=QCSXOCwT-dhaL6pms1ELHDigplcXskBcw2GdMDjFogp_geLRGoDl9w",
+    "date": "2026-12-21",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797874201957-4",
+    "slug": "one-drama-per-month-jan-can-this-love",
+    "title": "one drama per month 🇰🇷✨ Jan · Can This Love ...",
+    "summary": "2026 in K-dramas: one drama per month ✨ Jan · Can This Love Be Translated? — Netflix Feb · In Your Radiant Season — Disney Plus Mar · Boyfriend on ...",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESaQHEIkXXPlwo00F__pzvzFKb3iVBhyI7oyw03SxtfESnqVkOTB8zKt6Cy_35gXjB9GtFUNtLKyMrxXz7vfbSIZYhBQVPnbC3B2YwMSobuv2qVApcjXz_CkRST-wpknKqPJ5yK7w1KqII0w&gsessionid=QCSXOCwT-dhaL6pms1ELHDigplcXskBcw2GdMDjFogp_geLRGoDl9w",
+    "date": "2026-12-21",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797874202297-5",
+    "slug": "most-anticipated-k-dramas-coming-in-2027",
+    "title": "Most ANTICIPATED K-Dramas Coming in 2027! ...",
+    "summary": "rounded up 15 upcoming K-dramas confirmed for 2027, Netflix, Disney+, SBS, JTBC, and TVING are bringing some impressive projects to the screen,",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESaQHEIkXXd_w8G3OmcYHJBFLyvfIpqs0VSqu--XWNnKd6C6QgC_wtEjXZnRasYJbnk11FEOUyS0KhgZRn98uP9Ak4g57w4OG9yXS5PmVl6ylPzzaZ-EWy82fIaCkF6pdTYOJMZZNS18puuQ&gsessionid=QCSXOCwT-dhaL6pms1ELHDigplcXskBcw2GdMDjFogp_geLRGoDl9w",
+    "date": "2026-12-21",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797874202959-6",
+    "slug": "dracula-meets-dorian-gray-in-disneys-upcoming-korean",
+    "title": "Dracula Meets Dorian Gray In Disney+'s Upcoming Korean ...",
+    "summary": "Among Disney+'s upcoming 2027 releases is a new South Korean TV show that is a combination of Dracula and Dorian Gray, with horror and romance.",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESjQEBxCJF13ipn_zMnDu6h76VyhGEO9hK0oQE1QMGn9Se_IM53j6hOu3xgYS4va4Ru-c99FXB4vmM7CBQgl-MlwzsVuawxe-rUjtYFLH-_7xIERS19lXSBGb067yMSoUmKkPNKHX5Ou2DPgtHMkiJqlJMeLxdtSV3JLiF_jPSB6fPZ2pdw1kshQd5VOwvbAs&gsessionid=QCSXOCwT-dhaL6pms1ELHDigplcXskBcw2GdMDjFogp_geLRGoDl9w",
+    "date": "23 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797775262312-1",
     "slug": "cha-eun-woo-and-kim-soo-hyun-two-controversies-that",
     "title": "Cha Eun-woo & Kim Soo-hyun: Two Controversies That ...",
@@ -20503,7 +20605,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-20T14:01:06.011Z";
+export const LAST_UPDATED = "2026-12-21T17:30:03.103Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
