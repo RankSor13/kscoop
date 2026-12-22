@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1797953421793-1",
+    "slug": "lee-jin-wook-speaks-on-love-and-breakups-kpopmap",
+    "title": "Lee Jin-wook Speaks on Love and Breakups - Kpopmap",
+    "summary": "The video is a split-screen social media edit centered on a fictional news report about K-pop singer/actress IU and actor Lee Jong Suk. The top half shows black ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESoAEBxCJF11c9R8EY6ZFYq7JwXwzkHTKo_p9kmJZ3r2jlQR1GL9TsIvHPjWc4Odz1yN9puQ042E-pwSCofJQwdN--01lLyS-mw_1fOkDEBbi6xRjOavBGDCmx9ItKVAg9JIbMpOtdFib-lw9-HMCKQ1eYJhGYZHK_lpmSkxSeDTfEoWfnAOyYphEJJkExLSl195cJG6eKHEsLyZbUV-79GQoC&gsessionid=FNIHXuJ_LfbhrlMBfgOtrqLyePW0nDpxaBI-gafZL-EdPpWLBTLshw",
+    "date": "2026-12-22",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797953421949-2",
+    "slug": "iu-entertainer",
+    "title": "IU (entertainer)",
+    "summary": "Lee Ji-eun (Korean: 이지은 ; born May 16, 1993), also known by her stage name IU (아이유 ), is a South Korean singer-songwriter and actress.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESbAHEIkXXb1FgHwC4whzmk0QDxCzijJyjZSDbK3aLGszgEV0SY1aAhqc3brmrdUtRYOSgJAqdmNylO2TI8Z7rVE5a6_1Z1U2rnIdc5ATA5hep0BdLCLaD5-ZKLpCZVB_wX8qivPmas8zLRwstSw&gsessionid=FNIHXuJ_LfbhrlMBfgOtrqLyePW0nDpxaBI-gafZL-EdPpWLBTLshw",
+    "date": "3 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797953422062-3",
+    "slug": "gaja-k-drama-fans-look-the-2027-lineup-of",
+    "title": "GAJA, K-DRAMA FANS! 🎥🤭 LOOK: The 2027 lineup of ...",
+    "summary": "This post announces the cast lineup for two new Disney+ original Korean drama series, \"Unmasked: #KimHyun\" and \"Hyper Knife: #Seol Kyung Gu,\" scheduled for ...",
+    "category": "upcoming",
+    "author": "Dana Kim",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/gmanews/posts/gaja-k-drama-fans-look-the-2027-lineup-of-korean-dramas-to-be-released-on-disney/1846776860827296/",
+    "date": "4 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1797953422335-4",
+    "slug": "consider-this-your-2027-k-drama-watchlist-starter-pack",
+    "title": "Consider this your 2027 K-drama watchlist starter pack. 👀✨ ...",
+    "summary": "Title: Merry Berry Love (2026) Drama Number of Episodes: 10 Platform: Disney+. Disney+ has 6 new Korean dramas lined up for 2027, Premiere: October 7, 2026 ...",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/reel/DhO4ICiI9vK/",
+    "date": "13 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797953422762-5",
+    "slug": "2027-korean-title-line-up-sizzle-disney-singapore",
+    "title": "2027 Korean Title Line-up Sizzle | Disney+ Singapore",
+    "summary": "Streaming soon on #DisneyPlusSG. K-Dramas Coming in 2027! Netflix BURIED These Korean Series... K-Drama Couples of 2026 We're STILL Not Over!",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=wNHc3Mhjo6g",
+    "date": "13 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1797953423522-6",
+    "slug": "disney-has-unveiled-its-lineup-of-south-korean",
+    "title": "Disney+ has unveiled its lineup of South Korean ...",
+    "summary": "Disney+ has revealed major updates to its upcoming Korean entertainment lineup, including 'Moving 2,' 'The Koreans,' and several new dramas and variety shows ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESZgHEIkXXCa77mKBlpLG9e9sxVqHWmPWXoi_ubRGvoBbSdMt8oOgO3BDIjKDGtE2_nEsv_K5nTEnfOin4bCjs0xu10_a2C_--Y4-NECQKMYsFkdr8oBzJypON5pouoe6txb2vlWIqhA&gsessionid=lmKbZGVpCqoinBYSVYqzlzy5YsHKqSsEM35hFP0EenqIRFfftzAhVw",
+    "date": "5 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797874198429-1",
     "slug": "2027-is-going-to-be-another-exciting-year-for-k-drama",
     "title": "\"2027 is going to be another exciting year for K-drama ...",
@@ -20605,7 +20707,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-21T17:30:03.103Z";
+export const LAST_UPDATED = "2026-12-22T15:30:23.890Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
