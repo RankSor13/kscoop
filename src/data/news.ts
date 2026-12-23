@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1798039656392-1",
+    "slug": "kim-u-seok-and-kang-na-eon-break-up-kpopmap",
+    "title": "Kim U-seok and Kang Na-eon Break Up - Kpopmap",
+    "summary": "Kim U-seok and Kang Na-eon Break Up. The stars ended their public relationship after two years. Both agencies stated they decided to remain good colleagues.",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESmwEBxCJF1ysSNPF0dIusEDUUL-5lxXWZvxt09g3wi4enBVKSotOgeRqENM1qVF9aAET3UQmo3zzsSY5aD7Sxg_xE7Wrh9WQQK1sZZTquGLBacxJipuLzWhDxXg-cJk27kj18YosdvWBdY0rZZG024aZbRaz6abAe_ggi9h6l1UANyOjE5RipQffKb3HkfYGgEfevIn0iP1narGkHyA&gsessionid=h_bqNEq9AvjdwjMnVJJY05ji3On7O_3kEcHZ66F0I6wj8mHiUPxyBg",
+    "date": "2026-12-23",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798039658990-2",
+    "slug": "abc-news",
+    "title": "ABC News",
+    "summary": "NEW DOCUSERIES 'SURVIVING A SCANDAL' GOES BEHIND THE HEADLINES OF AMERICA'S MOST SCANDALOUS LIVES · ABC News Studios* The new docuseries “Surviving a Scandal ...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESXwHEIkXXahk9SzTZSDNj9PWiNhvo8IFxOU0C-3Npthmeljaf-yA1pVIpECJjaZN1wue15MJn2rvYjz6y2Ya3iQ9pynRKwLK9wN7eLL-bYp7nthZdsS0wKdOxjef_flQ2&gsessionid=h_bqNEq9AvjdwjMnVJJY05ji3On7O_3kEcHZ66F0I6wj8mHiUPxyBg",
+    "date": "1 day ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798039659472-3",
+    "slug": "new-to-k-dramas-what-to-watch-on-disney-and-hulu",
+    "title": "New To K-Dramas? What To Watch On Disney+ & Hulu",
+    "summary": "Find Korean dramas to watch on Disney+ and Hulu, preview the 2027 Korean slate, and learn how to watch with English subtitles or dubbing.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAEScgHEIkXXVli5oIY_ppBUcqtCKqpzylN7aSa-uUWpngCTIdc8l4NmBSoiJguyEqbLznjjD1Juf9LNLNLxLRBWviL2CbYnrl8gw26-0AZDl40eBUyXIA-9yVtpd3lMCJXyqC7M4Gxd6q6qjZksIxfUE-_ozg&gsessionid=h_bqNEq9AvjdwjMnVJJY05ji3On7O_3kEcHZ66F0I6wj8mHiUPxyBg",
+    "date": "2 days ago",
+    "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/FA685C3DB5498611E968A3BC60D42DACB07E31D740522DA32AD92DCA50B26357/scale?format=webp&amp;width=1200",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798039662263-4",
+    "slug": "2027-disney-hulu-korean-content-line-up",
+    "title": "2027 Disney+ Hulu Korean Content Line-up",
+    "summary": "A 2027 lineup that'll have you hooked. All these stories, only on Disney+ Hulu! ▻ SUBSCRIBE to the channel to get notified when new Disney+ videos are ...",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=oNHV0jcMLvI",
+    "date": "1 day ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798039663115-5",
+    "slug": "disney-plus-revealed-upcoming-kdramas-slate-for-2027",
+    "title": "Disney Plus Revealed Upcoming Kdramas Slate For 2027 🔥",
+    "summary": "on December 22, 2026. 2026 K-drama release dates, K-Dramas featured: - Gift - The Sacred Jewel - The Second Signal - Tantara - Your Ground - Family Matters ...",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/reel/DhQErmtxbVL/",
+    "date": "13 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798039663497-6",
+    "slug": "new-k-dramas-coming-to-disney-and-hulu-in-2027-parade",
+    "title": "New K-Dramas Coming to Disney+ and Hulu in 2027 - Parade",
+    "summary": "Discover the new Korean dramas coming to Disney+ and Hulu in 2027, including premiere dates, casts and plots featuring some of Korea's biggest stars.",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "parade.com",
+    "sourceUrl": "https://parade.com/tv/disney-plus-hulu-korean-dramas-2027",
+    "date": "13 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1797953421793-1",
     "slug": "lee-jin-wook-speaks-on-love-and-breakups-kpopmap",
     "title": "Lee Jin-wook Speaks on Love and Breakups - Kpopmap",
@@ -20707,7 +20809,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-22T15:30:23.890Z";
+export const LAST_UPDATED = "2026-12-23T15:27:43.619Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
