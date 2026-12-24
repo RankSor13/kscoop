@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1798125720725-1",
+    "slug": "korean-actors-who-were-horrible-actors-nana",
+    "title": "Korean Actors Who Were Horrible Actors😭 #nana ...",
+    "summary": "' Han So-hee appears in a black top; text says she was hated for 'Old photos of ther smoking And with tattoos.' Cha Eun-woo smiles in a blue blazer; text says ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/61566897934418/posts/korean-actors-who-were-horrible-actors-nana-leedahee-jisoo-rowoon-kimyoungdae/122273542664563264/",
+    "date": "2026-12-24",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798125721113-2",
+    "slug": "abbvie-news-center-news-press-releases-and-stories",
+    "title": "AbbVie News Center | News, Press Releases & Stories",
+    "summary": "Explore the latest AbbVie news, press releases, company announcements, and stories highlighting how we are advancing science and making a remarkable impact.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "news.abbvie.com",
+    "sourceUrl": "https://news.abbvie.com/",
+    "date": "1 day ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798125721290-3",
+    "slug": "10-best-korean-series-on-netflix-and-disney-in-2026-must",
+    "title": "10 Best Korean Series on Netflix & Disney+ in 2026 (Must- ...",
+    "summary": "Looking for the best Korean series on Netflix, Disney+, and Hulu in 2026? This list covers 10 must-watch Korean shows worth adding to your watchlist—from ...",
+    "category": "upcoming",
+    "author": "Dana Kim",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=ytm0oIoW0bE",
+    "date": "2026-12-24",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798125721909-4",
+    "slug": "lee-byung-huns-the-koreans-gets-first-look-from",
+    "title": "Lee Byung-hun's 'The Koreans' Gets First Look From ...",
+    "summary": "Lee Byung-hun's 'The Americans' reimagining 'The Koreans' and Park Seo-joon's 'Born Guilty' get first looks in Disney+ and Hulu's 2027 Korean sizzle.",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESmwEBxCJF13Z747P7egXbHAmnC0tKOM4EI9XmlN79dppR2bOzD52gUR9cb04ttNYvObWA8C2KzbeESoUjMEoDYIjSUU3_PqS2L9P7HNS0nsfG9Zmb5eLi9x18reOFwyKqRFljsxdWQ1gjQFtc5k3KkkqazXsPBHGfr9OfYcrLOeMekhoK5fkP63P0vHpc7ab6ZOreAyDa4f9_Yyk6Sg&gsessionid=WtUzxjDv7NBWkQ7-pq49mqzMY5xk0KCwxozzbrqE7lB9cedjAr5AoA",
+    "date": "2 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798125722033-5",
+    "slug": "watch-disney-previews-2027-k-drama-lineup",
+    "title": "Watch: Disney+ Previews 2027 K-Drama Lineup",
+    "summary": "Watch: Disney+ Previews 2027 K-Drama Lineup · “Portraits of Delusion” · “The Miracles of the Namiya General Store” · “CODE” · “Born Guilty” · “A Man's Man” · “The ...",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESkQEBxCJF15-O19zD06gxzhfiQg9sAhkOj1o8bAWA2NhgN-vDdYcft8aF25FPdSKW6TcO3Dg1Toe7w1npPHRwwcrLV5jgbCrsYlMtuJ8_R64aSSxS3IwE0Zk92y8EM5GwDHrCIiXRPb-eGAEkCtX3552umoXoy9SJGw5xGlFL47Nbuq0JGPvQgc9emDIV14AbfjaZ&gsessionid=WtUzxjDv7NBWkQ7-pq49mqzMY5xk0KCwxozzbrqE7lB9cedjAr5AoA",
+    "date": "1 day ago",
+    "image": "https://0.soompi.io/wp-content/uploads/2026/12/23143130/disney-1-.png",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798125722360-6",
+    "slug": "tantara-part-3-trailer-netflix-eng-sub",
+    "title": "Tantara | Part 3 Trailer | Netflix [ENG SUB]",
+    "summary": "TOP 12 Upcoming Kdramas | JANUARY 2026 Watch with Trailers!❤️ NEW K-DRAMAS NETFLIX, DISNEY+ & MORE. K-popdrama. New. 24K views · 3:36 · Go to channel ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESaQHEIkXXGKVcXYsiDl16FrsG8FJM4GA-w6HcoY5djq8uTHsNIsSJi3VZMaQtZNPZ-t9eZ_ha0oiw2vUT6P9PRA8S4ToNd-b9THUfwsPoocH-XXh4OikY8fY-Q2d5nT51flLJvqKB15jVpg&gsessionid=WtUzxjDv7NBWkQ7-pq49mqzMY5xk0KCwxozzbrqE7lB9cedjAr5AoA",
+    "date": "2026-12-24",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1798039656392-1",
     "slug": "kim-u-seok-and-kang-na-eon-break-up-kpopmap",
     "title": "Kim U-seok and Kang Na-eon Break Up - Kpopmap",
@@ -20809,7 +20911,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-23T15:27:43.619Z";
+export const LAST_UPDATED = "2026-12-24T15:22:02.469Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
