@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1798212349920-1",
+    "slug": "celebrities-open-up-about-remarriage-plans-kpopmap",
+    "title": "Celebrities Open Up About Remarriage Plans - Kpopmap",
+    "summary": "Seo In-young, Kim Sae-rom, and Oh Yoon-a discuss remarriage. and plans to marry next year. three Korean actor couples reportedly getting married in late 2026. ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESogEBxCJF11ir9K2YAUf_rI1YGb6uKvHoOr25WuwLcBM_nT_n-Yx1dm_iDggRaNhZXzV6KigYwa__FuJHK4jkuR1XlkcngpLrP7l2g2Tgov7xtcBaCixOKtzhnwufrcwommu32RI1IokhYomVocqSY54U9vQiLeoWyzD9kyLY8sjL27jQeqdabhmnntYWaDbDJxAVrOyBLh9pTx6OFHIFvxgVX7M&gsessionid=wJv0igAt-bfJJwbip07dSHycmJ0XmwJhg9fJ8zgCsHvsmv4Vd8KLKg",
+    "date": "2026-12-25",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798212352155-2",
+    "slug": "impact-of-zhou-yes-absence-on-drama-event-gossip-level",
+    "title": "Impact of Zhou Ye's absence on drama event gossip level",
+    "summary": "Honestly it's nothing, the gossip level dropped sooo much at this event since Zhou Ye isn't here ‍♀️ ‍",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAEShQEBxCJF1yj8P16o0WSv_aXDpH3YaBQIsC_Dbm-pTPhLd4_v0v6Nc-8vQr9sqBaE_ELXcq9ia6WxXoSEfir0Ht3IraqS1zZDs1Dh3-tHRJSJPMc5_KqpwkeEcbXaPCU3FmKIpRYDCFSa6c2rq7nfV8dWJIYilMjUoBbIoV9b_kYjjcugoAdQ&gsessionid=wJv0igAt-bfJJwbip07dSHycmJ0XmwJhg9fJ8zgCsHvsmv4Vd8KLKg",
+    "date": "2026-12-25",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798212352985-3",
+    "slug": "rapper-yang-hong-won-angered-as",
+    "title": "Rapper Yang Hong-won Angered as ...",
+    "summary": "Rapper Yang Hong-won Angered as 50000 Followers Leave After Adultery Scandal and Divorce His social media followers dropped from about 610000 to 565.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESkwEBxCJF19jrQeOA2cYaKSyJdWreRzZ5EvdWunhBupVePOPAspdN-_o0u8GYtL-CXRXGa3ycXkiCoddO4ffnFxmvfGUfvvw2K3Jq-REAPXdjnbNwQ6dYLA1IvBMSdXAjQq15WcJ8MkB_ugsjMsdpmcTi1J7OlZL-RGTI2fdpwmYcqoeFNyc2QK9K9eU6BwYa8_fXFf0&gsessionid=wJv0igAt-bfJJwbip07dSHycmJ0XmwJhg9fJ8zgCsHvsmv4Vd8KLKg",
+    "date": "3 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798212354923-4",
+    "slug": "2027-disney-kdrama-lineup-teaser-cant-wait-spoiler",
+    "title": "2027 Disney+ kdrama lineup teaser ✨🥰 Can't wait! | Spoiler",
+    "summary": "The video is a fast-paced promotional montage titled 'K DRAMAS IN NOVEMBER 2026' showcasing upcoming Korean drama releases. ... The visuals feature actors in ...",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAES0QEBxCJF13lDOdLRAIoPOVF6nLNPeasaym0X-17AcuXHfFSlwrITGT9k8gVbjjfbpOyfbeBGLGDnA27vcYJDfazjLEvVga24hSscQ8G0G2Gu9DskyS5I-i-BE9mx9PS-r84v1QhS9T64qCqnmi4ueHHa8lgJtOopF5PG3EXv_zGYHsieJjo_sZJ9i5NwK9FcoNBo-jYa639q0sobHvmMDTDVsKyOEmAT9kqQbZSxvPY3KMBnyp8aNqFNVjBnguFXmPbGGhRw41l6EPVKfkqdcn8G1Q&gsessionid=BD60fE4K1EmrmbMoSWpUZqvCFgnlUPmoGSpHsNJBFN0s0rgqy96pRw",
+    "date": "11 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798212357820-5",
+    "slug": "2027-disney-hulu-korean-content-line-up-includes-first",
+    "title": "2027 Disney+ Hulu Korean Content Line-up - Includes first ...",
+    "summary": "2027 Disney+ Hulu Korean Content Line-up - Includes first look at 'The Koreans' (A remake of FX's The Americans that follows North Korean spies in South Korea).",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESowEBxCJF1zI9jfOgbEJeS_ogyg3TWn-qFfqhgNjIC6QFe4h8liJJgnU1HG1bstHhHkM2KgC4ZsmMjiYMdAWPWNRwrBou1vRnVWyIbFMTBPkqaVTJG6loibeqXL0BhI-kv3Fm6Mt97p3wTIE8tQxytvrJ__8sR0-hyyAsSoqeS83EYUkjAXGo-_xMpLvj4b_Bbn0MUKXVgy8M_bD85EINtum56O0H&gsessionid=BD60fE4K1EmrmbMoSWpUZqvCFgnlUPmoGSpHsNJBFN0s0rgqy96pRw",
+    "date": "2026-12-25",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798212358216-6",
+    "slug": "kdrama-buddies-on-reels",
+    "title": "KDrama Buddies on Reels",
+    "summary": "Top 6 Upcoming December 2026 K-Dramas on Netflix and Disney+. The video is a promotional compilation advertising the 'Top 6 Dramas' coming in December 2026 ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESfwHEIkXXybZYlK7hqFLNMZbjfiBDzqXyTpXluVLMMTmkzpXYwEa0FzoMuT8Y8kgtj0Zwn3s_Fub4CEwqN15Lf-I221B01CAHQeKlpeMUKxMmwW0Nqjv1cIuG9SHTn49wvI7RW7lky8yLtJQKBTYnKZaLxUajXDavyF-EdlFuqEo&gsessionid=BD60fE4K1EmrmbMoSWpUZqvCFgnlUPmoGSpHsNJBFN0s0rgqy96pRw",
+    "date": "2026-12-25",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1798125720725-1",
     "slug": "korean-actors-who-were-horrible-actors-nana",
     "title": "Korean Actors Who Were Horrible Actors😭 #nana ...",
@@ -20911,7 +21013,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-24T15:22:02.469Z";
+export const LAST_UPDATED = "2026-12-25T15:25:59.856Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
