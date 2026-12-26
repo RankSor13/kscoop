@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1798295903045-1",
+    "slug": "korean-actors-and-their-breakthrough-drama-of-2026",
+    "title": "Korean Actors and Their Breakthrough Drama of 2026",
+    "summary": "First, actor Bae Nara is shown, followed by actress Han Jae-ha, with a split-screen declaring they 'Start dating in 2026.' Next, Shin Eun-soo is paired with ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/61572510481305/videos/korean-actors-and-their-breakthrough-drama-of-2026-kimyoojung-kimyoungdae-kimseo/1690246189417567/",
+    "date": "2026-12-26",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798295904079-2",
+    "slug": "from-0-at-age-18-to-multimillion-dollar-icons-kim-tae-hee",
+    "title": "From $0 at age 18 to multimillion-dollar icons, Kim Tae-hee ...",
+    "summary": "The video is a fast-paced K-celebrity gossip reel from 'Viral Korea' dated September 6, 2026, addressing rumors about actors Hyun Bin and Son Ye Jin, known as ...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAES1QEBxCJF12Iacbmv5vqkZ0yD5NvJPOEWc3PNBiy6ytUV301fhCTaKGJRD6Ktow4va6vopYQJ7ea_ElUnTD2eTlmh3072CZDqULL0X9epTNzlfhBA-sQiyEATXZtohrdhIPKmBbhPi6DhEwHJqc3A4ldGOOWBxVM7El-YtE0M_DmVTRp8cD6lU3z1ZUeumU6LiY_fn8KHrXI9Ch2ciIXukuBoe7UNCYhV95Qn0Tu2LfsTT4crPukc1X5XGccN-dbyrRcdHt_c4QPqTbPsNkjINlrD1uIVhxw&gsessionid=mGDLqdI_H3V4b87P9kRb6hoFgvV2syivsPZge-kTdo8vfFOTEn0ULQ",
+    "date": "2026-12-26",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798295905722-3",
+    "slug": "news-nyc-mayors-office",
+    "title": "News - NYC Mayor's Office",
+    "summary": "Read the latest press releases, executive orders, statements, and transcripts from the NYC Mayor's Office.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESZAHEIkXXqtXzWFO4D8HlXE8ue0-gtpSXyo9oyM3nLkIbRqCLUoPL0-FHWQz0iTIHX3q1mJ-Zb7lGbUYq36AItXmWxqBeTmQbsm9NrLDWqVAtmM9Im_vxhpqlQVFHynhAXlNPReI&gsessionid=mGDLqdI_H3V4b87P9kRb6hoFgvV2syivsPZge-kTdo8vfFOTEn0ULQ",
+    "date": "3 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798295905950-4",
+    "slug": "news-the-white-house",
+    "title": "News – The White House",
+    "summary": "The latest transcripts, proclamations, executive orders, and press releases from The White House.",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESXgHEIkXXDPI9zRNQCcDvUDuUQxWzCO4DPM68mpRZ-9sGEoyPAHdDLCR-z1XhuUqsO5ESuqyo7UWMjt2AdizFTLLZ9CoZxkk31lcEjWyeNVD7QsIc3fvXp5uClk82ZQQ&gsessionid=mGDLqdI_H3V4b87P9kRb6hoFgvV2syivsPZge-kTdo8vfFOTEn0ULQ",
+    "date": "1 day ago",
+    "image": "https://www.whitehouse.gov/wp-content/uploads/2025/01/WH47-Social-Share-Card-Navy-1200x628-1.png",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798295906110-5",
+    "slug": "january-2026watch-with-trailers-new-k-dramas",
+    "title": "JANUARY 2026🫰Watch with Trailers!❤️ NEW K-DRAMAS ...",
+    "summary": "Hi everyone! Just to add a little more information about Hometown Romance: the drama will be available on Disney+ in select regions. If Disney+ doesn't ...",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=4T7BbJgjtGU",
+    "date": "2026-12-26",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798295906870-6",
+    "slug": "ready-for-more-k-series-disney-unveiled-its",
+    "title": "READY FOR MORE K-SERIES? 🎬 Disney+ unveiled its ...",
+    "summary": "Disney+ Korea unveils the K-drama/Variety Show lineup for the first half of 2026. 'Perfect Crown' - IU, Byeon WooSeok 'The Remarried Empress' - Shin MinAh, Ju ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESzQEBxCJF12RoB0dYJVBVhVd0QWUOczq0zTB0pphO5RdI3zx63Jv0cJmpSff1jsN7TcRSTNCfCTO1Ye8h0kbNefxmOfM_G67-188f6gdWlVJ3LUnnFhwuKdd8GA79CoiQPFvECVHXi8UxWUZ4SkWwSIdxv8d89ptGS9QemIlk35CQ9dMHKdCtJ9CTHOfiouiYbfLDJyrtfytGZj_9dSd0OFfQOWmqLw7h8ZkhvCnKAyMy4qUQZ2MmtxyMv8Wz6Cmx7dgXc4pHUprQSuqPkfUS&gsessionid=O7j8rnuhRbH3tU6c-PmpDD_7-EgqvEkQ7UxGPVQ7E1W_bxZi0Ftw5w",
+    "date": "2026-12-26",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1798212349920-1",
     "slug": "celebrities-open-up-about-remarriage-plans-kpopmap",
     "title": "Celebrities Open Up About Remarriage Plans - Kpopmap",
@@ -21013,7 +21115,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-25T15:25:59.856Z";
+export const LAST_UPDATED = "2026-12-26T14:38:27.098Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
