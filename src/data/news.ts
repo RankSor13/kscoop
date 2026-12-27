@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1798383607317-1",
+    "slug": "korean-actors-who-break-up-in-2026-dramaevolution",
+    "title": "Korean Actor's Who Break Up In 2026 | Dramaevolution",
+    "summary": "It covers five pairings: Jung Kyung-ho and Girls' Generation's Sooyoung, who ended their 14-year relationship in June citing busy schedules and remaining ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESoQEBxCJF1wM4CjLDcniz7kGDJadU3ysxdNnkCIknDog5hqYqWLkoY919oL2BUnjQPMYNlWUtuhBal7IHFnmCgf4yhYhH9Ad6Pip1PcM3jytZWB27cv7mqPOGS9EUv-bOBxvcoOGazFwYo9Kf5avzum9vtm84ISBwTthRFmgxHZnny8cWhTM7pmW9_8JJJQ7-NU8OBr9BunbeL0eM2Gu_YeLUNg&gsessionid=CQn6FsvG5G3AkSY12IdBCpg_qcjMW2LXaOaOrUHop2Ki5DFn5-0yww",
+    "date": "2026-12-27",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798383607471-2",
+    "slug": "2027-disney-kdrama-lineup-teaser",
+    "title": "2027 Disney+ Kdrama Lineup Teaser",
+    "summary": "'Your Personal Taxi' (Netflix, Oct 1); 'Doctor X: Mafia in White' November 2026: Romance, Action & More 'The Remarried Empress' (Hulu/Disney+, Nov 4), ' ...",
+    "category": "upcoming",
+    "author": "Soo Min Lee",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAES0QEBxCJF120Jd2bmmly5WKmCd5KvE5KJx2a-wEh3XXIk1WWLOhFuF5unEp7eMS8kuv9oHM3nKsFlgYCg0Gt_5RhDUArrwwKn0mPWaAgX4nLDvoa_7Pa6o3sMpBtfcz34_s54QkwObvrBWNWw7hnuPaDgv0PXaHOyNZX8xiHU3w66_2sqP4cDsP3NXEEzdyzbk1xu1enZZVvJhJLiQ-67COAV28zuGf8DBFAukZaLIMgobfU6VrGHU9gcKmxEq1qJ2rc9rnwgnDyqSkkqO8FuAwhLfA&gsessionid=W88uDKlw95iHAkBEHFC0unc1NbENaL9DmvFaYVdTf81Kk33vXACwZQ",
+    "date": "2026-12-27",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798383607603-3",
+    "slug": "new-releases-on-disney-hulu-and-espn-in-january-2027",
+    "title": "New Releases On Disney+, Hulu & ESPN In January 2027",
+    "summary": "... upcoming K-drama series Portraits of Portraits of Delusion, Disney+ & Hulu. Release Date: January 6 (4-Episode Premiere). New Episodes Release Date: January 13.",
+    "category": "upcoming",
+    "author": "Dana Kim",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESfAHEIkXXlO-5hJoucC8prq_7h92BlUohIuZ6Udib8946iOH2oe0Qb7LMpAGSdgcPbVTYM-m-_zzKVOhfbDu4gNszVBQ4MoHUTrgbY4hmDBk2Pv6TqnUgHUcGx2HMA2GClOGIlNq6WKnuQZRajdRqg0751J6n6e8q_tnNED8&gsessionid=W88uDKlw95iHAkBEHFC0unc1NbENaL9DmvFaYVdTf81Kk33vXACwZQ",
+    "date": "2 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798383607905-4",
+    "slug": "10-best-k-dramas-of-2026-that-took-over-the-world",
+    "title": "10 Best K-Dramas of 2026 That Took Over the World ...",
+    "summary": "2026 delivered nonstop hits from January right through Christmas. K-dramas of 2026 across Netflix, Disney+, A Shop for Killers Season 2 — Disney+",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESaQHEIkXX0EWXITC_xBQxwS-dz_just_cW8bMao_Ljsq-8_dATO18FpTrBYLhg5Q-tEWtocGHx7hlU3VWCX7NQ5w3PsOl5Vz4hYtSFTdXXT1VpXF2vV7Jcl7Qtw53fXSM7oJq54Yjs-mzEA&gsessionid=W88uDKlw95iHAkBEHFC0unc1NbENaL9DmvFaYVdTf81Kk33vXACwZQ",
+    "date": "2026-12-27",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798383608037-5",
+    "slug": "even-west-end-and-broadway-stars-have-their-own-fangirl",
+    "title": "Even West End and Broadway stars have their own fangirl ...",
+    "summary": "Theater actress Joanna Ampil shares her love for South Korea and opens up about being a proud BTS fan. Watch the full conversation on Beyond the Exchange. K- ...",
+    "category": "trending",
+    "author": "Mia Kwon",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/ANCalerts/posts/even-west-end-and-broadway-stars-have-their-own-fangirl-moments-theater-actress/1692648966226611/",
+    "date": "2026-12-27",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "trending",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798383608309-6",
+    "slug": "k-pop-origins-how-it-all-started-in-pop-culture-sugenious",
+    "title": "K-Pop Origins: How It All Started in Pop Culture | Sugenious",
+    "summary": "This video provides a roundup of recent viral news and controversy in the K-pop industry. Key topics include a viral video of Jang-Hao that sparked controversy, ...",
+    "category": "trending",
+    "author": "Rina Baek",
+    "source": "google.com",
+    "sourceUrl": "https://www.google.com/goto?url=CAESuQEBxCJF19_xq6MeKKfS24QCIWGcORVFH0hSO5u1Ec6rStZyZ-ah2KUL1G8akQcBewy30olF2qu4hrbTtw8tAXsyTNHe5mpm3L9YPcLP6q4f4aF82pKYPNJWoYLCyIy1RPh_wtRJ_hSx-3Dir7ihom5--RzwW5_Uxl0wvObfPkG4Shxe7l23JNwKkBCi6MFSHVtXJpt2aOuMSBDBD2s2nhnpoUsqTpy2yf7O8eN2_63ma-VYKkktRp1pGw&gsessionid=FpECPBCVazUwFo4r4QOL1E17B6xAkzRxmquo59NvoE4TEzzOxQRncQ",
+    "date": "2026-12-27",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "trending",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1798295903045-1",
     "slug": "korean-actors-and-their-breakthrough-drama-of-2026",
     "title": "Korean Actors and Their Breakthrough Drama of 2026",
@@ -21115,7 +21217,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-26T14:38:27.098Z";
+export const LAST_UPDATED = "2026-12-27T15:00:09.091Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
