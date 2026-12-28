@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1798482442068-1",
+    "slug": "actor-kim-woo-seok-and-actress-kang-na-eon-broke-up",
+    "title": "Actor Kim Woo Seok & actress Kang Na Eon — broke up🙀🙀🙀",
+    "summary": "South Korean actors Kim Woo Seok and Kang Na Eon have broken up after dating for approximately two years. maintaining an informational, gossip-news tone ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/61586541503733/videos/actor-kim-woo-seok-actress-kang-na-eon-broke-up-shorts-shorts-shortsfeed-shortdr/1741491544214754/",
+    "date": "2026-12-28",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798482443819-2",
+    "slug": "actor-kim-soo-hyun-is-staging-a-legal-battle-against",
+    "title": "Actor Kim Soo-hyun is staging a legal battle against ...",
+    "summary": "Actor Kim Soo-hyun is staging a legal battle against financially struggling discount chain Homeplus over 1.04 billion won ($783,000) in unpaid ad modeling fees.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/thekoreatimes/posts/actor-kim-soo-hyun-is-staging-a-legal-battle-against-financially-struggling-disc/1503303748642052/",
+    "date": "2026-12-28",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798482443960-3",
+    "slug": "korean-star-seemingly-caught-lying-following-marriage",
+    "title": "Korean Star Seemingly Caught Lying Following Marriage ...",
+    "summary": "A Korean star has announced both his marriage to a non-celebrity woman and the news of expecting a child, drawing renewed attention to his awkward remarks. ...",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "koreaboo.com",
+    "sourceUrl": "https://www.koreaboo.com/news/korean-star-seemingly-caught-lying-marriage-premarital-pregnancy-announcement/",
+    "date": "5 days ago",
+    "image": "https://image.koreaboo.com/2026/12/Heo-Kyung-Hwan-FI-2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798482444656-4",
+    "slug": "jo-yun-hui-recommends-marriage-despite-divorce",
+    "title": "Jo Yun-hui Recommends Marriage Despite Divorce",
+    "summary": "This Gossip Grid video examines rumors surrounding South Korean actress Jun Ji Hyun and her husband, businessman Choi Jun Hyuk.",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/jo-yun-hui-recommends-marriage-despite-divorce/29771150835873375/",
+    "date": "2026-12-28",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798482446041-5",
+    "slug": "sm-entertainment-confirms-fate-of-2-male-idols-following",
+    "title": "SM Entertainment Confirms Fate Of 2 Male Idols Following ...",
+    "summary": "This week, an old magazine piece returned to the spotlight, claiming that two popular male idols from the same group were secretly in a relationship",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/photo.php?fbid=1234149245939494&set=a.195828639771565&type=3",
+    "date": "2026-12-28",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798482446307-6",
+    "slug": "seolhyun-faces-another-acting-backlash-for-tantara",
+    "title": "Seolhyun Faces Another Acting Backlash for 'Tantara'",
+    "summary": "Seolhyun faces renewed criticism over her pronunciation and emotional delivery in Netflix's Tantara, raising questions about her growth as an actress.",
+    "category": "gossip",
+    "author": "Rina Baek",
+    "source": "kbizoom.com",
+    "sourceUrl": "https://kbizoom.com/seolhyun-acting-controversy-tantara-netflix/",
+    "date": "6 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1798383607317-1",
     "slug": "korean-actors-who-break-up-in-2026-dramaevolution",
     "title": "Korean Actor's Who Break Up In 2026 | Dramaevolution",
@@ -21217,7 +21319,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-27T15:00:09.091Z";
+export const LAST_UPDATED = "2026-12-28T18:27:26.500Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
