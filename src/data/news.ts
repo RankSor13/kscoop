@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1798560619492-1",
+    "slug": "korean-actors-who-break-up-in-2026-lee-jong-suk-and-more",
+    "title": "Korean Actors Who Break Up in 2026: Lee Jong Suk & More",
+    "summary": "It begins with actor Jo Jung-suk and singer Gummy, noted as having dated for 5 years, shown in a wedding photo. Next is actor Namkoong- min and Jin Ah-reum, ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/dramaevolution/videos/korean-actors-who-break-up-in-2026/1813474159725503/",
+    "date": "5 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798560620434-2",
+    "slug": "korean-stars-removed-from-variety-shows-viral-claims-vs",
+    "title": "Korean Stars Removed From Variety Shows: Viral Claims vs ...",
+    "summary": "Seo Yea-ji, Kim Ji-won, and Han So-hee—were removed or withdrew from variety shows over scheduling, creative disputes, or controversy.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/waseem.ahmed.372559/videos/a-viral-graphic-claims-top-korean-starsincluding-lee-jong-suk-ji-chang-wook-kim/1204230955283202/",
+    "date": "3 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798560621162-3",
+    "slug": "kim-hye-yoons-father-seeks-divorce-help-kpopmap",
+    "title": "Kim Hye-yoon's Father Seeks Divorce Help - Kpopmap",
+    "summary": "Next, Koo Hye-sun and Ahn Jae-hyun's social-media-played-out breakup is described with emphasis on exposed texts and accusations. The third case, Seo Taiji and ...",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/Kpopmap/videos/kim-hye-yoons-father-seeks-divorce-help/1070795856037927/",
+    "date": "2026-12-29",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798560622552-4",
+    "slug": "kim-hye-yoon-finally-reveals-her-boyfriend",
+    "title": "Kim Hye yoon Finally Reveals her boyfriend",
+    "summary": "Welcome to H and H Media, your go-to place for Hollywood & Asian celebrity news! Kim Hye-yoon's journey to success wasn't easy.",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=uN8EPnYWX6Y",
+    "date": "18 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798560623452-5",
+    "slug": "all-2026-kdramas-104-shows",
+    "title": "All 2026 KDramas (104 shows)",
+    "summary": "The Substitute Korean Drama - 2026, Release: November 23 – December 21, Release: December 11 – December 25, 2026 Network: Netflix Where to watch: Netflix My ...",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "mydramalist.com",
+    "sourceUrl": "https://mydramalist.com/list/Lp6xxwY4?page=2",
+    "date": "13 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798560623906-6",
+    "slug": "33-kdramas-coming-in-2026-ultimate-year-for",
+    "title": "33 Kdramas Coming in 2026: Ultimate Year for ...",
+    "summary": "'MADE IN KOREA S02' releasing 9 Sep on Disney+, Featured titles include 'The Husband' Disney+, July 4), 'A Shop For Killers 2' (Action/Thriller, Disney+, July ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/61589975070272/videos/33-kdramas-coming-in-2026-so-many-good-kdramas-are-comingg-2026-is-set-to-be-the/1814923462949260/",
+    "date": "2026-12-29",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1798482442068-1",
     "slug": "actor-kim-woo-seok-and-actress-kang-na-eon-broke-up",
     "title": "Actor Kim Woo Seok & actress Kang Na Eon — broke up🙀🙀🙀",
@@ -21319,7 +21421,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-28T18:27:26.500Z";
+export const LAST_UPDATED = "2026-12-29T16:10:24.612Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
