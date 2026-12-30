@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1798645682816-1",
+    "slug": "actress-abruptly-deletes-social-media-post-after",
+    "title": "Actress Abruptly Deletes Social Media Post After ...",
+    "summary": "The actress in question, Ryu Da In, recently made a belated Christmas update on her Instagram featuring multiple candid pictures.",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "koreaboo.com",
+    "sourceUrl": "https://www.koreaboo.com/news/actress-abruptly-deletes-social-media-post-after-accidentally-revealing-actor-boyfriend/",
+    "date": "3 hours ago",
+    "image": "https://image.koreaboo.com/2026/12/rdi.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798645683522-2",
+    "slug": "jung-ga-eun-addresses-ring-swapping-suspicions-over",
+    "title": "Jung Ga-eun addresses ring-swapping suspicions over ' ...",
+    "summary": "Jung Ga-eun, an actress who made headlines after an appraisal found that her wedding ring might be counterfeit when she tried to sell it following her ...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "mt.co.kr",
+    "sourceUrl": "https://www.mt.co.kr/en/entertainment/2026/12/29/2026122916590752873",
+    "date": "1 day ago",
+    "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=662,fit=cover,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122916590752873_1.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798645684290-3",
+    "slug": "season-31s-yeong-ho-responds-to-ok-suns-allegations",
+    "title": "Season 31's Yeong-ho Responds to Ok-sun's Allegations",
+    "summary": "Yeong-ho said he had decided not to respond but posted because his current girlfriend had been harmed. subjected to insults about her appearance and personal ...",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "mk.co.kr",
+    "sourceUrl": "https://www.mk.co.kr/en/hot-issues/12244778",
+    "date": "2 days ago",
+    "image": "https://pimg.mk.co.kr/news/cms/202612/29/news-p.v1.20261229.39b630fc39274d65ae091a8edc953242_R.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798645689972-4",
+    "slug": "korean-actress-addresses-viral-controversy13-years-later",
+    "title": "Korean Actress Addresses Viral Controversy...13 Years Later",
+    "summary": "Another notable scandal involves actor Kim Seon-ho, who faced severe criticism after his ex-girlfriend accused him of coercing her into an abortion. Kim ...",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/koreaboorewind/posts/korean-actress-addresses-viral-controversy13-years-later/1235930095761409/",
+    "date": "2026-12-30",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798645690255-5",
+    "slug": "actor-gong-hyung-jin-whose-business-reportedly-failed",
+    "title": "Actor Gong Hyung-jin, whose business reportedly failed ...",
+    "summary": "Actor Gong Hyung-jin, whose business reportedly failed, has been delinquent on corporate health insurance premiums for 18 months… “Plans to close down”. By Ahra ...",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "mt.co.kr",
+    "sourceUrl": "https://www.mt.co.kr/en/entertainment/2026/12/30/2026123014595636589",
+    "date": "7 hours ago",
+    "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=872,fit=cover,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026123014595636589_1.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798645691282-6",
+    "slug": "an-incredible-watch-list-of-korean-dramas-released-2022",
+    "title": "An Incredible Watch List of Korean Dramas Released 2022 ...",
+    "summary": "Disney+ Hotstar has 10 new K-dramas for 2026 and your popcorn is already on standby ✨ Sweet romances, dramatic plot twists and your next obsession, all in ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/p/DhZI-zvCP63/",
+    "date": "2026-12-30",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1798560619492-1",
     "slug": "korean-actors-who-break-up-in-2026-lee-jong-suk-and-more",
     "title": "Korean Actors Who Break Up in 2026: Lee Jong Suk & More",
@@ -21421,7 +21523,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-29T16:10:24.612Z";
+export const LAST_UPDATED = "2026-12-30T15:48:11.732Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
