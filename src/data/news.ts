@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1798732591655-1",
+    "slug": "song-kang-actor-takes-legal-action-against-malicious",
+    "title": "Song Kang — Actor Takes Legal Action Against Malicious ...",
+    "summary": "Actor Song Kang's agency Namoo Actors files a police complaint against malicious commenters, vowing strict legal action without leniency or settlement.",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "en.koreadaily.com",
+    "sourceUrl": "https://en.koreadaily.com/song-kang-legal-action-malicious-commenters/",
+    "date": "12 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798732592009-2",
+    "slug": "song-kangs-agency-files-criminal-complaint-over-malicious",
+    "title": "Song Kang's agency files criminal complaint over malicious ...",
+    "summary": "Namoo Actors announces legal action against malicious posts targeting Song Kang after collecting evidence through fan reports and its own monitoring.",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "t.co",
+    "sourceUrl": "https://t.co/jaWpfI0Xd5",
+    "date": "5 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798732592112-3",
+    "slug": "song-kangs-agency-takes-strong-legal-action-against",
+    "title": "Song Kang's Agency Takes Strong Legal Action Against ...",
+    "summary": "Song Kang's agency is taking strong legal action against malicious online comments targeting him. posted malicious content targeting our artist Song Kang.",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "soompi.com",
+    "sourceUrl": "https://www.soompi.com/article/1901748wpp/song-kangs-agency-takes-strong-legal-action-against-malicious-posts",
+    "date": "12 hours ago",
+    "image": "https://0.soompi.io/wp-content/uploads/2026/12/31132143/song-kang-2026.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798732592349-4",
+    "slug": "it-always-hurts-thoughttrendss-s",
+    "title": "It always hurts | Thoughttrendss S",
+    "summary": "The video is a social media clip about the breakup of a famous South Korean celebrity couple, identified by visuals as Song Joong-ki and Song Hye-kyo.",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/61594845312863/videos/it-always-hurts/1652168639917981/",
+    "date": "3 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798732593048-5",
+    "slug": "ex-befirsts-ryoki-miyama-and-shuri-split-16-months",
+    "title": "Ex-BE:FIRST's Ryoki Miyama and Shuri split 16 months ...",
+    "summary": "Ryoki Miyama and actress Shuri confirmed on 31 December. Ryoki Miyama and Shuri split 16 months after wedding amid alleged Hana no Maria musical affair scandal",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "m.dailyhunt.in",
+    "sourceUrl": "https://m.dailyhunt.in/news/india/english/indiatimes-epaper-indtimes/exbefirsts+ryoki+miyama+and+shuri+split+16+months+after+wedding+amid+alleged+hana+no+maria+musical+affair+scandal-newsid-n738263977",
+    "date": "2 hours ago",
+    "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/e7/94/f1/e794f1aaf1692a541fc8c61235ed954925018cf2d32315674a62bf8a65495afe.webp",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798732593484-6",
+    "slug": "song-kang-takes-legal-action-against-malicious",
+    "title": "Song Kang Takes Legal Action Against Malicious ...",
+    "summary": "Song Kang is taking legal action against people who posted malicious comments about him. On December 31, his agency Namoo Actors announced on its official ...",
+    "category": "gossip",
+    "author": "Rina Baek",
+    "source": "news.mydramalist.com",
+    "sourceUrl": "https://news.mydramalist.com/article/30110-song-kang-legal-action-malicious-commenters",
+    "date": "11 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1798645682816-1",
     "slug": "actress-abruptly-deletes-social-media-post-after",
     "title": "Actress Abruptly Deletes Social Media Post After ...",
@@ -21523,7 +21625,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-30T15:48:11.732Z";
+export const LAST_UPDATED = "2026-12-31T15:56:33.553Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
