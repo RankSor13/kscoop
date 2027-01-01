@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1798820315344-1",
+    "slug": "namoo-actors-revealed-on-december-31-that-a-criminal",
+    "title": "Namoo Actors revealed on December 31 that a criminal ...",
+    "summary": "Woman Sentenced for Falsely Accusing Actor Gong Yoo of Harassment.☹️ A woman in her 40s has been given a suspended prison sentence for posting false and ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/aigoo.net/posts/namoo-actors-revealed-on-december-31-that-a-criminal-complaint-concerning-malici/1239352585419506/",
+    "date": "2027-01-01",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798820315713-2",
+    "slug": "kim-soo-hyuns-legal-troubles-continue-with-massive",
+    "title": "Kim Soo Hyun's Legal Troubles Continue With Massive ...",
+    "summary": "Kim Soo Hyun is facing another major legal dispute, as his agency Gold Medalist has filed a lawsuit against Homeplus demanding 1.045 billion won ...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=9pI6gkdH26k",
+    "date": "5 days ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798820316499-3",
+    "slug": "youtuber-arrested-for-using-ai-to-destroy-k-stars-career",
+    "title": "YouTuber Arrested For Using AI To Destroy K-Star's Career!",
+    "summary": "... actor. Investigators say the YouTuber manipulated a voice recording and faked text messages to falsely claim that the star had dated an actress when she was ...",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "youtube.com",
+    "sourceUrl": "https://www.youtube.com/watch?v=r2ZKcqpqv2M",
+    "date": "2027-01-01",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798820317167-4",
+    "slug": "netflix-k-drama-list-2026-17-upcoming-shows-revealed",
+    "title": "Netflix K-Drama List 2026: 17 Upcoming Shows Revealed",
+    "summary": "Netflix Korea 2026 Drama Lineup 1.Can This Love Be Translated ( released) 2.Boyfriend on Demand (March 02) 3.Take Charge of My Heart 4.Our Sticky Love ...",
+    "category": "upcoming",
+    "author": "Hana Cho",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/groups/netflixkoreanseries/posts/42309011182031710/",
+    "date": "2027-01-01",
+    "image": "https://sfile.chatglm.cn/images-ppt/a78d07243519.jpg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798820317313-5",
+    "slug": "10-best-k-dramas-of-2026",
+    "title": "10 Best K-Dramas Of 2026",
+    "summary": "10 Best K-Dramas Of 2026 · 10 The East Palace · 9 The Remarried Empress · 8 Bloodhounds Season 2 · 7 The Art of Sarah · 6 Four Hands, Two Sonatas · 5 Dead-End Job · 4 ...",
+    "category": "upcoming",
+    "author": "Mia Kwon",
+    "source": "screenrant.com",
+    "sourceUrl": "https://screenrant.com/best-k-drama-shows-2026-ranked/",
+    "date": "2 days ago",
+    "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/kim-moo-yul-in-teach-you-a-lesson-1x1.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798820318145-6",
+    "slug": "netflix-has-released-a-total-of-16-exclusive-original-korean",
+    "title": "Netflix has released a total of 16 exclusive original Korean ...",
+    "summary": "Upcoming K-Dramas Premiering on Netflix in 2026: 1. The Wonderfools 2. Bloodhounds S2 3. Show Business 4. East Palace 5. Boyfriend On Demand 6. The Art Of ...",
+    "category": "upcoming",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/hyeong2023.kd/posts/netflix-has-released-a-total-of-16-exclusive-original-korean-drama-in-2026-1-can/1132944649780670/",
+    "date": "1 day ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "upcoming",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1798732591655-1",
     "slug": "song-kang-actor-takes-legal-action-against-malicious",
     "title": "Song Kang — Actor Takes Legal Action Against Malicious ...",
@@ -21625,7 +21727,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2026-12-31T15:56:33.553Z";
+export const LAST_UPDATED = "2027-01-01T16:18:38.283Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
