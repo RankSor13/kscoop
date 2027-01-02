@@ -103,6 +103,108 @@ const IMG = {
 // ---------------------------------------------------------------------------
 export const NEWS: NewsItem[] = [
   {
+    "id": "live-1798902026989-1",
+    "slug": "park-bo-young-and-gong-myung-face-dating-rumors",
+    "title": "Park Bo Young and Gong Myung Face Dating Rumors ...",
+    "summary": "Park Hyung Sik Boldly Denied Romantic Involvement With Actress Park Bo Young As of January 25th, actor Hyungsik has addressed the dating rumors with Park Bo ...",
+    "category": "gossip",
+    "author": "Ji Yeon Park",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/DramaSlave/posts/park-bo-young-and-gong-myung-face-dating-rumors-after-reported-sightings-agency/1750842086613387/",
+    "date": "2027-01-02",
+    "image": "https://sfile.chatglm.cn/images-ppt/9be0638b46b2.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798902027301-2",
+    "slug": "dispatch-reports-park-bo-young-and-gong",
+    "title": "DISPATCH REPORTS PARK BO YOUNG AND GONG ...",
+    "summary": "Park Hyung Sik Boldly Denied Romantic Involvement With Actress Park Bo Young As of January 25th, actor Hyungsik has addressed the dating rumors with Park Bo ...",
+    "category": "gossip",
+    "author": "Soo Min Lee",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/photo.php?fbid=122296388126087952&set=a.122143787864087952&type=3",
+    "date": "2027-01-02",
+    "image": "https://sfile.chatglm.cn/images-ppt/0ba5c3374361.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798902027475-3",
+    "slug": "dispatch-exposes-park-bo-young-and-gong-myungs",
+    "title": "Dispatch Exposes Park Bo-young and Gong Myung's ...",
+    "summary": "Park Hyung Sik Boldly Denied Romantic Involvement With Actress Park Bo Young As of January 25th, actor Hyungsik has addressed the dating rumors with Park Bo ...",
+    "category": "gossip",
+    "author": "Dana Kim",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/groups/love.kdrama/posts/1818446573178684/",
+    "date": "2027-01-02",
+    "image": "https://sfile.chatglm.cn/images-ppt/0cbd0a3ee8b8.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": true
+  },
+  {
+    "id": "live-1798902027590-4",
+    "slug": "park-bo-young-reacts-as-her-dating-secret-with-4-year",
+    "title": "Park Bo Young Reacts As Her Dating Secret With 4-Year ...",
+    "summary": "Park Bo Young Reacts As Her Dating Secret With 4-Year-Younger Gong Myung Gets Revealed, 'A Bit Shy'. Park Bo Young and Gong Myung's fans are excited as the ...",
+    "category": "gossip",
+    "author": "Hana Cho",
+    "source": "bollywoodshaadis.com",
+    "sourceUrl": "https://www.bollywoodshaadis.com/articles/park-bo-young-and-gong-myung-88208",
+    "date": "7 hours ago",
+    "image": "https://www.bollywoodshaadis.com/img/article-l-20271113144647686000-xl.webp",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798902028017-5",
+    "slug": "congratulations-to-the-new-couple-in-town-gong-myung",
+    "title": "congratulations to the new couple in town Gong Myung (공명 ...",
+    "summary": "Korean media outlet Dispatch has exclusively revealed that actress Park Bo-young (36) and actor Gong Myung (32) are dating! K-gossip & Korean!",
+    "category": "gossip",
+    "author": "Mia Kwon",
+    "source": "instagram.com",
+    "sourceUrl": "https://www.instagram.com/reel/Dhr2-dvNoWr/",
+    "date": "7 hours ago",
+    "image": "https://sfile.chatglm.cn/images-ppt/4b718e6f12d7.jpg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
+    "id": "live-1798902028418-6",
+    "slug": "the-agency-of-park-bo-young-and-gong-myoung",
+    "title": "The agency of Park Bo-young and Gong Myoung ...",
+    "summary": "The agency of Park Bo-young and Gong Myoung confirmed Saturday that the two South Korean actors are in a relationship, Korean entertainment website Soompi ...",
+    "category": "gossip",
+    "author": "Rina Baek",
+    "source": "facebook.com",
+    "sourceUrl": "https://www.facebook.com/100084645005614/posts/the-agency-of-park-bo-young-and-gong-myoung-confirmed-saturday-that-the-two-sout/1169048722593284/",
+    "date": "2027-01-02",
+    "image": "https://sfile.chatglm.cn/images-ppt/381738f62ea9.jpeg",
+    "tags": [
+      "gossip",
+      "korean-entertainment"
+    ],
+    "hot": false
+  },
+  {
     "id": "live-1798820315344-1",
     "slug": "namoo-actors-revealed-on-december-31-that-a-criminal",
     "title": "Namoo Actors revealed on December 31 that a criminal ...",
@@ -21727,7 +21829,7 @@ function buildHeroFeatures(items: NewsItem[], count = 3) {
 
 export const HERO_FEATURES = buildHeroFeatures(NEWS);
 
-export const LAST_UPDATED = "2027-01-01T16:18:38.283Z";
+export const LAST_UPDATED = "2027-01-02T15:00:28.541Z";
 
 // ---------------------------------------------------------------------------
 // AUTO-GENERATED ARTICLE BODIES
